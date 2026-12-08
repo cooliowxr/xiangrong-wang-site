@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cooliowxr.github.io/xiangrong-wang-site/sitemap-index.xml
