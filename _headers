@@ -1,0 +1,28 @@
+# Cloudflare Pages 响应头配置
+#
+# 核心目的：Strict-Transport-Security（HSTS）
+#
+# 为什么必须加：
+#   国内部分手机浏览器（小米系等）会对未备案域名弹出「该网站未完成ICP备案」整屏提示，
+#   用户从聊天软件里点开 http:// 开头的链接时，浏览器会先发一次明文请求再跳转，
+#   中途既慢又更容易触发安全告警。HSTS 让浏览器在第一次访问之后，
+#   直接把 http:// 升级成 https://，不再发出明文请求。
+#
+# 生效范围：max-age 内（2 年）浏览器对 wangxiangrong.win 及其所有子域强制 HTTPS。
+# includeSubDomains 让 www 也一并覆盖 —— www 的 301 跳转目标本来就是 https。
+#
+# 注意：这里刻意不写 preload。preload 表示已提交到浏览器预加载名单，
+# 实际并未提交，写上去只是误导，且一旦误提交无法撤回。
+#
+# 其余几项是常规安全加固，与备案提示无关：
+#   X-Frame-Options      禁止被任意站点 iframe 嵌入（防点击劫持）
+#   X-Content-Type-Options 禁止浏览器 MIME 猜测
+#   Referrer-Policy      跨站跳转时不带完整 URL（国内搜索引擎会算作外链来源）
+#   Permissions-Policy   本站用不到这些设备能力，直接关掉
+
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()

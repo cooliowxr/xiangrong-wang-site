@@ -1,0 +1,56 @@
+# 王向荣 · 个人学术网站
+
+> 王向荣，博士，高级畜牧师。湖南省畜牧兽医研究所动物营养研究室出身，现任新希望六和饲料 BU 华中大区产品部总经理、饲料 BU 数字营养中心总经理。加州大学戴维斯分校访问学者（合作导师 Ermias Kebreab）。研究方向为饲料原料营养价值评价、饲料添加剂评估与畜禽肉品质调控；本站以原创观点与行业观察为主，每月 2–3 篇，并持续追踪 AI 在精准营养、配方模型、行业研究与农牧企业 Agent 落地中的应用。
+
+个人学术主页，中英双语两个版本，内容取自本人公开履历材料。现任职于新希望六和，负责饲料产品与数字营养体系建设。曾于加州大学戴维斯分校（UC Davis）从事访问学者研究，合作导师 Ermias Kebreab，方向为畜牧业全生命周期（LCA）碳排放足迹与模型研究。
+
+本站以**原创观点与行业观察**为主，每月更新 2–3 篇，均为本人独立撰写，固定结构「结论先行 → 要点 → 展开 → 问答 → 结语」。每篇另提供纯 Markdown 原文副本（链接见各条目）。
+
+当前在推进的工作：鸿瞳·数字营养体系与自主配方系统；肉牛与生猪的精准营养评估；华中大区 20 家工厂的技术与产品团队；饲料产业链的横向观察。
+
+未来的 AI 主线：AI 与精准营养、配方模型；AI 驱动的行业研究与观点生产；AI Agent 在农牧企业的落地；AI 在成本、品质与生产预测等业务场景。
+
+研究领域：动物营养、饲料原料营养价值评价、饲料添加剂评估、畜禽肉品质调控、精准营养与自主配方系统、畜牧业全生命周期评价、饲料企业数字化转型。
+
+## 观点与行业观察
+
+- [科研选题怎么才能落到地上](https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/research-that-lands/): 选题能不能落地，不取决于实验做得多漂亮，而取决于它有没有走完真问题、假设、方案、数据、结论、落地这条链路。每一环都有各自的判断标准，缺一环，成果就只能停在文献里。　结论：选题能不能落地，不取决于实验做得多漂亮，而取决于它有没有走完真问题、假设、方案、数据、结论、落地这六环。每一环都有各自能被证伪的判断标准，缺一环，成果就只能停在文献里。六个问题里有一个答不清楚，这个课题就还不到可以开工的程度。
+  - Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/research-that-lands.md
+- [猪场数字化的五道关口，与每道关口的判断标准](https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/farm-digitisation-reality/): 数字化项目停在大屏演示阶段，往往不是技术选型的问题，而是卡在数据可得性、口径一致性、现场闭环、责任归属和投入产出五道关口上。每一道关口都应该有一个能被证伪的判断标准。　结论：大多数数字化项目不是死于技术，而是死于一个朴素的环节——它没能回答「凭什么说它有用」。把「有用」拆成数据可得性、口径一致性、现场闭环、责任归属、投入产出五道关口，每一关给出一个能被证伪的判断标准。立项时逐条问一遍，三条以上答不清楚，项目最需要的就不是更好的技术方案，而是更诚实的目标定义。
+  - Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/farm-digitisation-reality.md
+- [精准营养真正落地，要依次过五关](https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/precision-nutrition-landing-path/): 数字配方系统上线不等于精准营养落地。把原料检测、营养需要、配方求解、试验验证和规模复制五件事真正做成一条链，配方才从"算得出来"变成"用得住"。　结论：数字配方系统上线不等于精准营养落地。原料数据、营养需要、配方求解、试验验证、规模复制，五件事依次成立，配方才从「算得出来」变成「用得住」。这套体系里数字化解决的是速度，不是正确性——前三关的基本功不扎实，系统只是让错误跑得更快。
+  - Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/precision-nutrition-landing-path.md
+- [中美饲料产业链的差异，不在配方技术，而在价值分配结构](https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/us-feed-value-chain/): 2026 年 4 月随团调研美国饲料产业链上 11 家不同业态企业之后，我的判断是：配方技术上的差距在收敛，但价值究竟被分配给谁，构成了两国饲料行业更本质的分野。　结论：2026 年 4 月随团调研美国饲料产业链上 11 家不同业态企业之后的判断是：中美饲料行业的最大差异不在配方技术本身，而在价值分配结构。中国头部企业的配方、原料评价与工艺水平已经不弱，真正的差距是价值在链条上被怎么切分——配方能力变成可单独采购的服务，产能变成可灵活调用的代工资源，「养好猪」这件事由营养咨询和数据平台承接。
+  - Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/us-feed-value-chain.md
+- [从卖产品到卖结果：数字营养体系的三层结构](https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/from-product-to-outcome/): 鸿瞳·数字营养体系不是把传统配方工作搬到线上，而是把「原料—需要量—配方—效果」这条链路拆成三个可以独立度量、独立定价的层次。　结论：精准营养如果只是把传统配方工作搬到线上，它带来的价值非常有限。真正产生复利的是把「原料—需要量—配方—效果」这条链路拆成三层：原料数据层、需要量模型层、配方与效果层。每一层都可以独立度量、独立定价；黑箱一旦打开，价值就能从一袋饲料里被拆出来，单独成为一项专业服务。
+  - Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/from-product-to-outcome.md
+
+### 主题
+
+- [科研方法](https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/research-method/): 1 篇
+- [数字化落地](https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/digitalisation/): 1 篇
+- [精准营养](https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/precision-nutrition/): 1 篇
+- [产业链与价值分配](https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/value-chain/): 1 篇
+- [数字营养体系](https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/digital-nutrition/): 1 篇
+
+## 学术成果与荣誉
+
+- [成果总览](https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/): 学术论文 15 篇（含 SCI 收录 7 篇）、科技成果奖励 3 项、企业与人才荣誉 5 项，以及研究项目、授权发明专利、实用新型与湖南省地方标准。逐条标注作者位次、编号与时间。
+
+## 学习与工作经历
+
+- [经历](https://cooliowxr.github.io/xiangrong-wang-site/zh/career/): 共 7 段工作经历，现任新希望六和 饲料 BU 华中大区产品部总经理；此前在湖南省畜牧兽医研究所动物营养研究室从事研究十年，并有美国访学与规模化猪场驻场经历。同页含教育背景、学术身份与学术编辑审阅经验。
+- [教育背景](https://cooliowxr.github.io/xiangrong-wang-site/zh/career/#education): 湖南农业大学。
+
+## 当前重点与未来方向
+
+- [重点与方向](https://cooliowxr.github.io/xiangrong-wang-site/zh/focus/): 现在在做的事（四条主线）与接下来的 AI 主线（四条方向）、推进节奏。
+
+## 关于本站
+
+- [English version](https://cooliowxr.github.io/xiangrong-wang-site/en/): Xiangrong Wang, Ph.D., Senior Animal Husbandry Engineer. Formerly with the Animal Nutrition Laboratory of the Hunan Institute of Animal Husbandry and Veterinary Medicine; currently General Manager, Central China Region Product Department, Feed BU, and General Manager, Digital Nutrition Center, Feed BU, at New Hope Liuhe. Visiting scholar at UC Davis under Prof. Ermias Kebreab. Research interests: nutritional value evaluation of feed ingredients, feed additive assessment, and meat quality regulation in livestock. This site publishes original perspectives and industry observation — two or three pieces a month — and tracks AI in precision nutrition, formulation modelling, industry research and agent deployment in livestock enterprises.
+- [RSS](https://cooliowxr.github.io/xiangrong-wang-site/zh/rss.xml) · [JSON Feed](https://cooliowxr.github.io/xiangrong-wang-site/zh/feed.json)：文章订阅
+- [专业资源](https://cooliowxr.github.io/xiangrong-wang-site/zh/resources/): 饲料原料双语数据库等在建资源。
+- [联系方式](https://cooliowxr.github.io/xiangrong-wang-site/zh/contact/): 电子邮箱 cooliowxr@163.com。
+- [Sitemap](https://cooliowxr.github.io/xiangrong-wang-site/sitemap-index.xml): 全部页面索引。
+- [JSON-LD 结构化数据](https://cooliowxr.github.io/xiangrong-wang-site/zh/): 站内每页均带 schema.org 结构化数据（Person / Article / FAQPage / ScholarlyArticle / ItemList 等）。

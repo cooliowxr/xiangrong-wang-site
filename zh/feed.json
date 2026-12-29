@@ -1,0 +1,106 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "王向荣 · 观点与行业观察",
+  "home_page_url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/",
+  "feed_url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/feed.json",
+  "description": "关于饲料行业、动物营养与企业数字化的原创观点与行业观察，每月 2–3 篇。",
+  "language": "zh-CN",
+  "authors": [
+    {
+      "name": "王向荣",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/research-that-lands/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/research-that-lands/",
+      "title": "科研选题怎么才能落到地上",
+      "summary": "选题能不能落地，不取决于实验做得多漂亮，而取决于它有没有走完真问题、假设、方案、数据、结论、落地这条链路。每一环都有各自的判断标准，缺一环，成果就只能停在文献里。",
+      "content_text": "",
+      "date_published": "2026-10-22T00:00:00.000Z",
+      "tags": [
+        "科研选题",
+        "成果转化",
+        "动物营养",
+        "方法论"
+      ],
+      "_meta": {
+        "topic": "research-method",
+        "topicLabel": "科研方法"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/farm-digitisation-reality/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/farm-digitisation-reality/",
+      "title": "猪场数字化的五道关口，与每道关口的判断标准",
+      "summary": "数字化项目停在大屏演示阶段，往往不是技术选型的问题，而是卡在数据可得性、口径一致性、现场闭环、责任归属和投入产出五道关口上。每一道关口都应该有一个能被证伪的判断标准。",
+      "content_text": "",
+      "date_published": "2026-09-10T00:00:00.000Z",
+      "tags": [
+        "数字化转型",
+        "猪场管理",
+        "判断标准",
+        "组织落地"
+      ],
+      "_meta": {
+        "topic": "digitalisation",
+        "topicLabel": "数字化落地"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/precision-nutrition-landing-path/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/precision-nutrition-landing-path/",
+      "title": "精准营养真正落地，要依次过五关",
+      "summary": "数字配方系统上线不等于精准营养落地。把原料检测、营养需要、配方求解、试验验证和规模复制五件事真正做成一条链，配方才从\"算得出来\"变成\"用得住\"。",
+      "content_text": "",
+      "date_published": "2026-07-18T00:00:00.000Z",
+      "tags": [
+        "精准营养",
+        "配方数字化",
+        "产业化落地",
+        "原料评价"
+      ],
+      "_meta": {
+        "topic": "precision-nutrition",
+        "topicLabel": "精准营养"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/us-feed-value-chain/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/us-feed-value-chain/",
+      "title": "中美饲料产业链的差异，不在配方技术，而在价值分配结构",
+      "summary": "2026 年 4 月随团调研美国饲料产业链上 11 家不同业态企业之后，我的判断是：配方技术上的差距在收敛，但价值究竟被分配给谁，构成了两国饲料行业更本质的分野。",
+      "content_text": "",
+      "date_published": "2026-06-12T00:00:00.000Z",
+      "tags": [
+        "行业观察",
+        "饲料产业链",
+        "美国考察",
+        "数字化转型"
+      ],
+      "_meta": {
+        "topic": "value-chain",
+        "topicLabel": "产业链与价值分配"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/from-product-to-outcome/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/from-product-to-outcome/",
+      "title": "从卖产品到卖结果：数字营养体系的三层结构",
+      "summary": "鸿瞳·数字营养体系不是把传统配方工作搬到线上，而是把「原料—需要量—配方—效果」这条链路拆成三个可以独立度量、独立定价的层次。",
+      "content_text": "",
+      "date_published": "2026-04-08T00:00:00.000Z",
+      "tags": [
+        "数字营养",
+        "饲料配方",
+        "精准营养",
+        "企业实践"
+      ],
+      "_meta": {
+        "topic": "digital-nutrition",
+        "topicLabel": "数字营养体系"
+      }
+    }
+  ]
+}

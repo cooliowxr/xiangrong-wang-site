@@ -1,0 +1,106 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Xiangrong Wang · Perspectives",
+  "home_page_url": "https://cooliowxr.github.io/xiangrong-wang-site/en/",
+  "feed_url": "https://cooliowxr.github.io/xiangrong-wang-site/en/feed.json",
+  "description": "Original perspectives and industry observations on the feed industry, animal nutrition and digitalisation — two or three pieces a month.",
+  "language": "en-US",
+  "authors": [
+    {
+      "name": "Xiangrong Wang",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/en/"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/research-that-lands/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/research-that-lands/",
+      "title": "How to choose research questions that actually land",
+      "summary": "Whether a project lands is not decided by how elegant the experiment was, but by whether it has completed the chain of real problem, hypothesis, design, data, conclusion and adoption. Each link has its own test, and a missing link leaves the work stranded in the literature.",
+      "content_text": "",
+      "date_published": "2026-10-22T00:00:00.000Z",
+      "tags": [
+        "Research design",
+        "Translation of results",
+        "Animal nutrition",
+        "Methodology"
+      ],
+      "_meta": {
+        "topic": "research-method",
+        "topicLabel": "Research method"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/farm-digitisation-reality/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/farm-digitisation-reality/",
+      "title": "Five gates in farm digitalisation, and the test for each",
+      "summary": "Digital programmes rarely fail on technology. They stall at five gates — data availability, definition parity, field closure, ownership and payback — and each of them needs a test that can actually be falsified.",
+      "content_text": "",
+      "date_published": "2026-09-10T00:00:00.000Z",
+      "tags": [
+        "Digitalisation",
+        "Farm management",
+        "Decision criteria",
+        "Organisational delivery"
+      ],
+      "_meta": {
+        "topic": "digitalisation",
+        "topicLabel": "Digitalisation"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/precision-nutrition-landing-path/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/precision-nutrition-landing-path/",
+      "title": "Precision nutrition takes five gates to land",
+      "summary": "A digital formulation system going live is not the same as precision nutrition landing. Ingredients, requirements, formulation, validation and scale-up have to work as one chain before a formula becomes something you can actually run.",
+      "content_text": "",
+      "date_published": "2026-07-18T00:00:00.000Z",
+      "tags": [
+        "Precision nutrition",
+        "Digital formulation",
+        "Industrial implementation",
+        "Ingredient evaluation"
+      ],
+      "_meta": {
+        "topic": "precision-nutrition",
+        "topicLabel": "Precision nutrition"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/us-feed-value-chain/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/us-feed-value-chain/",
+      "title": "The gap between the Chinese and US feed industries is not formulation — it is value distribution",
+      "summary": "After visiting eleven companies across the US feed value chain in April 2026, my conclusion is that the gap in formulation technology is narrowing, while the structural difference in who captures the value is the more fundamental divide.",
+      "content_text": "",
+      "date_published": "2026-06-12T00:00:00.000Z",
+      "tags": [
+        "Industry perspectives",
+        "Feed value chain",
+        "US study tour",
+        "Digital transformation"
+      ],
+      "_meta": {
+        "topic": "value-chain",
+        "topicLabel": "Value chain and value distribution"
+      }
+    },
+    {
+      "id": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/from-product-to-outcome/",
+      "url": "https://cooliowxr.github.io/xiangrong-wang-site/en/writing/from-product-to-outcome/",
+      "title": "From selling products to selling outcomes: three layers of a digital nutrition system",
+      "summary": "The Hongtong digital nutrition system is not about moving traditional formulation work online. It splits the chain of ingredients, requirements, formulation and response into three layers that can be measured and priced independently.",
+      "content_text": "",
+      "date_published": "2026-04-08T00:00:00.000Z",
+      "tags": [
+        "Digital nutrition",
+        "Feed formulation",
+        "Precision nutrition",
+        "Industry practice"
+      ],
+      "_meta": {
+        "topic": "digital-nutrition",
+        "topicLabel": "Digital nutrition system"
+      }
+    }
+  ]
+}

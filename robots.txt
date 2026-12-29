@@ -1,4 +1,71 @@
+# robots.txt — 王向荣 · 个人学术网站
+
+# 全站允许抓取。本站内容为公开学术与职业履历，没有需要屏蔽的路径。
 User-agent: *
 Allow: /
+
+# --- AI 答案型爬虫（放行，否则不会出现在 AI 答案里） ---
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: YandexBot
+Allow: /
+User-agent: PetalBot
+Allow: /
+
+# --- AI 训练型爬虫 ---
+# 放行。想退出训练语料时，把下面 Allow 改成 Disallow: /，
+# 这不会影响 AI 答案对你的引用。
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: Diffbot
+Allow: /
+User-agent: YouBot
+Allow: /
+User-agent: Timpibot
+Allow: /
+User-agent: SemrushBot
+Allow: /
+User-agent: AhrefsBot
+Allow: /
+
+# 面向 AI / 智能体的内容索引：
+# https://cooliowxr.github.io/xiangrong-wang-site/llms.txt
+# https://cooliowxr.github.io/xiangrong-wang-site/llms-full.txt
 
 Sitemap: https://cooliowxr.github.io/xiangrong-wang-site/sitemap-index.xml

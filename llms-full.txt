@@ -1,0 +1,1430 @@
+# 王向荣 · 个人学术网站（全文版）
+
+> 王向荣，博士，高级畜牧师。湖南省畜牧兽医研究所动物营养研究室出身，现任新希望六和饲料 BU 华中大区产品部总经理、饲料 BU 数字营养中心总经理。加州大学戴维斯分校访问学者（合作导师 Ermias Kebreab）。研究方向为饲料原料营养价值评价、饲料添加剂评估与畜禽肉品质调控；本站以原创观点与行业观察为主，每月 2–3 篇，并持续追踪 AI 在精准营养、配方模型、行业研究与农牧企业 Agent 落地中的应用。
+
+本文件包含全站正文，供检索增强与语料导入使用。页面地址与发布时间一并给出。
+
+## 当前在做的事
+
+### 鸿瞳·数字营养体系与自主配方系统
+
+牵头构建「1+8」模块的数字营养体系，带领团队开发具有自主知识产权的「鸿瞳·NHF」配方系统， 已在新希望体系内所有饲料厂应用，使新希望六和成为全国第一家使用自主配方系统的农牧企业。
+- 状态：体系内全部饲料厂落地
+
+### 肉牛与生猪的精准营养评估
+
+「鸿瞳·SAT for Beef」可精准评估肉牛的营养需要，为牧场量身打造最优 TMR 日粮； 「鸿瞳·SAT for Swine」在研，根据猪品种、日龄和环境等因素预测营养需要量， 并通过近红外快速检测的原料营养指标设计最适宜的配方。
+- 状态：Beef 已上线 · Swine 在研
+
+### 华中大区 20 家工厂的技术与产品团队
+
+兼任饲料 BU 华中大区产品部总经理，负责华中大区 20 家工厂的技术团队， 把「卖产品」的经营口径转向「卖结果」：围绕效果、成本与稳定性组织业务， 最终指向客户的利润、生产效率、健康风险与资本回报。
+- 状态：在岗
+
+### 饲料产业链的横向观察
+
+2026 年 4 月陪同董事长赴美调研饲料产业链上不同业态企业 11 家，涵盖添加剂企业、核心料公司、 营养服务公司、全价料公司、合作社饲料厂与独立养猪公司。核心判断：美国头部企业已普遍从 「卖产品」转向「卖结果」，中美饲料行业的最大差异不在配方技术本身，而在价值分配结构。
+- 状态：持续跟踪
+
+## 未来的 AI 主线
+
+### AI 与精准营养、配方模型
+
+营养需要量、配方优化、原料替代——这些问题的共同点是约束多、目标清楚、数据在企业手里， 是大模型与机器学习真正能落地的地方。我关注的是：当预测模型足够准之后， 配方决策该由人做还是由模型做，边界在哪里。
+具体追问：
+- 营养需要量模型的精度上限与数据瓶颈
+- 从「模型给建议」到「模型进生产系统」的中间地带
+- 近红外与模型结合：原料端的数据怎样才算够用
+
+### AI 驱动的行业研究与观点生产
+
+写文章这件事本身正在被 AI 改写。我关心的不是「AI 能不能替人写」， 而是哪些环节上人的判断仍然不可替代——选题、从证据里提出假设、 决定什么该写什么不该写。顺便把 AI 用在信息处理上：检索、综述、交叉验证。
+具体追问：
+- 观点的可证伪性：怎么写才经得起同行挑刺
+- AI 检索的可靠性边界与交叉验证方法
+- 人机协作写作里，署名与责任如何划分
+
+### AI Agent 在农牧企业的落地
+
+企业里最容易见效的 Agent 不是「会聊天的」，而是接在既有流程上的： 查标准、比配方、汇总试验数据、起草技术报告、把专家经验变成可检索的知识。 我关注从演示到生产之间那道沟——数据、权限、评估、以及谁为它的输出负责。
+具体追问：
+- 知识库怎么建才不是「把文档塞进向量库」
+- Agent 输出的评估与责任边界
+- 一线专家经验的可沉淀化路径
+
+### AI 在成本、品质与生产预测等业务场景
+
+企业最终为结果付费：成本降多少、品质稳不稳、出问题能不能提前看到。 这一层的 AI 离业务最近，也最容易被「只做 demo 不接系统」的团队误判。 我关注的是预测精度如何真正转化成生产动作。
+具体追问：
+- 从预测精度到生产动作的最后一公里
+- 质量与肉质数据的可采集性
+- AI 投入的回报怎么算清楚
+
+## 学术论文
+
+### 不同日龄北京鸭与临武鸭胸肉品质关系及其基于 1H NMR 的代谢组学研究
+
+- 作者：Xiangrong Wang, Guitao Jiang, Ermias Kebreab, Jinghui Li, Xiaoyu Feng, Chuang Li, Xu Zhang, Xuan Huang, Chengkun Fang, Rejun Fang, Qiuzhong Dai
+- 刊物：Food Research International
+- 年份：2020　作者位次：第一作者
+- 著录： 133(7)
+- 影响因子：3.579
+- 分区：中科院二区
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-01
+
+### 妊娠后期与泌乳期日粮添加葡萄籽多酚对母猪血清抗氧化状态与初乳免疫球蛋白含量的影响
+
+- 作者：Xiangrong Wang, Guitao Jiang, Ermias Kebreab, Qifang Yu, Jinghui Li, Xu Zhang, He He, Rejun Fang, Qiuzhong Dai
+- 刊物：Journal of Animal Science
+- 年份：2019　作者位次：第一作者
+- 著录： 97(6): 2515-2523
+- 影响因子：1.697
+- 分区：中科院二区
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-02
+
+### 采用 600 MHz 1H 核磁共振波谱比较临武鸭与北京鸭肉类代谢物组成
+
+- 作者：Xiangrong Wang, Chengkun Fang, Jianhua He, Qiuzhong Dai, Rejun Fang
+- 刊物：Poultry Science
+- 年份：2017　作者位次：第一作者
+- 著录： 96(1): 192-199
+- 影响因子：2.216
+- 分区：中科院二区
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-03
+
+### 表皮生长因子通过缓解氧化应激保护 IPEC-J2 细胞免于脂多糖诱导的凋亡
+
+- 作者：Xiaopeng Tang, Bo Liu, Xiangrong Wang, Qifang Yu, Rejun Fang
+- 刊物：International Journal of Molecular Sciences
+- 年份：2018　作者位次：合作者（第 3 位）
+- 著录： 19(3): 848-862
+- 影响因子：4.183
+- 分区：中科院二区
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-04
+
+### 雷帕霉素靶点信号通路对雌激素介导的猪小肠上皮细胞 NaPi-IIb 蛋白表达的影响
+
+- 作者：R. J. Fang, Z. F. Xiang, L. C. Hu, W. Q. Su, X. P. Tang, and X. R. Wang
+- 刊物：Journal of Animal Science
+- 年份：2016　作者位次：合作者（第 6 位）
+- 著录： 94: 303-306
+- 影响因子：1.863
+- 分区：中科院二区
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-05
+
+### 酶制剂对临武鸭柑橘渣与山楂渣养分、氨基酸和能量利用效率的影响
+
+- 作者：Zhang Xu, Haobang Li, Guitao Jiang, Xiangrong Wang, Xuan Huang, Chuang Li, Duanqin Wu, Qiuzhong Dai
+- 刊物：Tropical Animal Health and Production
+- 年份：2018　作者位次：合作者（第 4 位）
+- 著录： 50(6): 1405-1410
+- 影响因子：1.089
+- 分区：中科院三区
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-06
+
+### 蛋氨酸对 4～8 周龄临武鸭生产性能、胴体性状、内脏器官指数与血清生化指标的影响
+
+- 作者：Jiang G, Li C, Huang X, Zhang X, Hu Y, Wang X, Wu D, Dai Q
+- 刊物：Brazilian Journal of Poultry Science
+- 年份：2018　作者位次：合作者（第 6 位）
+- 著录： 20(2): 387-392
+- 影响因子：0.607
+- 分区：中科院四区
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-07
+
+### 酵母硒和亚硒酸钠对临武鸭血清抗氧化能力及蛋硒存留动态变化的影响
+
+- 作者：王向荣, 黄璇, 李闯, 蒋桂韬, 张旭, 戴求仲, 方热军
+- 刊物：动物营养学报
+- 年份：2016　作者位次：第一作者
+- 著录： 28(11): 3528-3535
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-08
+
+### 早期断奶应激对仔猪肠黏膜屏障功能的影响及其监测与修复
+
+- 作者：王向荣, 贺建华, 戴求仲, 方热军
+- 刊物：动物营养学报
+- 年份：2014　作者位次：第一作者
+- 著录： 26(11): 3197-3202
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-09
+
+### 饲粮代谢能水平对笼养蛋鸭产蛋性能、蛋品质和血清生化指标的影响
+
+- 作者：黄璇, 李闯, 熊华丽, 蒋桂韬, 张旭, 王向荣, 胡艳, 戴求仲
+- 刊物：动物营养学报
+- 年份：2018　作者位次：合作者（第 6 位）
+- 著录：(10): 3882-3888
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-10
+
+### 产蛋高峰期临武鸭苏氨酸需要量
+
+- 作者：黄璇, 李闯, 蒋桂韬, 张旭, 胡艳, 王向荣, 戴求仲
+- 刊物：动物营养学报
+- 年份：2017　作者位次：合作者（第 6 位）
+- 著录：(10): 3489-3495
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-11
+
+### 复合酶制剂对几种糟渣类原料养分利用率和代谢能的影响
+
+- 作者：张旭, 黄璇, 李闯, 王向荣, 蒋桂韬, 吴端钦, 戴求仲
+- 刊物：动物营养学报
+- 年份：2017　作者位次：合作者（第 4 位）
+- 著录：(12): 4433-4439
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-12
+
+### 姜黄渣对蛋鸡生产性能、蛋品质及蛋黄胆固醇和丙二醛含量的影响
+
+- 作者：张旭, 蒋桂韬, 王向荣, 李昊帮, 黄璇, 李闯, 戴求仲
+- 刊物：动物营养学报
+- 年份：2016　作者位次：合作者（第 3 位）
+- 著录：(09): 2795-2801
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-13
+
+### 临武鸭对添加复合酶棕榈粕和椰子粕的养分、氨基酸和能量的利用率
+
+- 作者：张旭, 蒋桂韬, 王向荣, 李闯, 黄璇, 吴端钦, 戴求仲
+- 刊物：动物营养学报
+- 年份：2016　作者位次：合作者（第 3 位）
+- 著录：(08): 2360-2366
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-14
+
+### 饲粮钙水平对 7～11 周龄临武鸭生长性能、胫骨发育及血清生化指标的影响
+
+- 作者：李闯, 黄璇, 蒋桂韬, 王向荣, 张旭, 戴求仲
+- 刊物：动物营养学报
+- 年份：2015　作者位次：合作者（第 4 位）
+- 著录：(12): 3871-3877
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/achievements/#pub-15
+
+## 荣誉与奖励
+
+- 湖南省科技进步二等奖（二等奖）· 优质麻鸭饲料高效利用及肉蛋品质调控技术研究与应用 · 2017 年 12 月
+- 湖南省科技进步三等奖（三等奖）· 黄羽肉鸡饲料营养调控技术研究与应用 · 2013 年
+- 益阳市科技进步一等奖（一等奖）· 高效环保型畜禽饲料配制技术与营养增效剂研制 · 2011 年
+- 2024 第八届国际饲料加工技术研讨会“面向未来的饲料信息官”称号 · 第八届国际饲料加工技术研讨会
+- 2023 新希望六和 饲料 BU 2022 年度“组织贡献奖” · 新希望六和 饲料 BU
+- 2022 “新希望·哈佛数字化转型战略加速项目”优秀学员 · 哈佛商学院 · 新希望·哈佛数字化转型战略加速项目
+- 2021 新希望集团“科技驱动先进团队”奖 · 新希望集团
+- 2020 山东省潍坊市“鸢都产业领军人才” · 山东省潍坊市
+
+## 观点与行业观察（全文）
+
+### How to choose research questions that actually land
+
+- 发布：2026-10-22
+- 标签：Research design、Translation of results、Animal nutrition、Methodology
+- 主题：Research method（https://cooliowxr.github.io/xiangrong-wang-site/en/topics/research-method/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/research-that-lands/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/research-that-lands.md
+
+Whether a project lands is not decided by how elegant the experiment was, but by whether it has completed the chain of real problem, hypothesis, design, data, conclusion and adoption. Each link has its own test, and a missing link leaves the work stranded in the literature.
+
+**结论先行**
+
+Whether a project lands is not decided by how elegant the experiment was, but by whether it has completed the chain of real problem, hypothesis, design, data, conclusion and adoption. Each link has a test that can be falsified, and a missing link leaves the work stranded in the literature. If one of the six questions cannot be answered, the project is not yet ready to start.
+
+**关键要点**
+
+- A real problem keeps recurring on the floor. Problems found in the literature have usually already been solved; the work that fits research is the blurry, cross-department, unclaimed problem nobody has formally posed.
+- A hypothesis is one sentence that can be knocked down: because A, B will happen; if C does not hold, B does not hold. Without a stated failure condition, every result can only be read as acceptable.
+- Before you start, write down the independent variable, the dependent variable, the control and the confounders, and fix the sampling protocol. Post-hoc explanations always exist; admitting them in advance costs far less.
+- Settle the definitions before you collect, not after. Changing a definition voids what has already been collected, and that is the most expensive thing in a project cycle.
+- A conclusion must be reproducible and explicable. Reproducibility is the pass mark; explanation is where the value is. Adoption needs someone to take it, something to change, and a channel for the results to come back.
+
+After twenty years of fundamental research, looking back at the work that got used and the work that was beautifully executed and stayed in the papers, the difference was rarely effort or difficulty.
+
+The difference was **the chain**.
+
+I break a project that lands into six links: a real problem, a hypothesis, a design, data, a conclusion, and adoption. Here is what each one has to clear.
+
+## Link one: a real problem — it must be something that keeps recurring on the floor
+
+Many topics begin with the literature rather than with the field. That is not automatically wrong, but it has a structural defect: problems in the literature are problems **other people have already solved**. The fact that you can read about it means an answer already exists. Doing it again usually means repeating it under different conditions.
+
+The genuine difficulty on a farm tends to be something else: things that surface repeatedly across dashboards, reports, feed plants and production sites, but that have never actually been raised as a problem in their own right. They usually look like this:
+
+- A metric that comes out differently at different plants, with nobody able to say where the difference comes from;
+- A formula that works well at the research station and becomes ambiguous on a large site;
+- A supplier change that was followed by a problem nobody can trace.
+
+The signature of such problems is that they are **vague, cross-functional and unowned**. That is also exactly what research is best equipped to handle: turning something vague into something measurable.
+
+One hard rule I apply at the topic stage: **someone must exist who would want the answer immediately**. If the result would only be asked about three years later, the topic was probably not a real problem to begin with.
+
+## Link two: a hypothesis — one sentence that can be knocked down
+
+Between the problem and the hypothesis, one step is routinely skipped: treating "I will study X" as though it were the hypothesis.
+
+"I will study X" is a topic. A hypothesis is a sentence that can be overturned, roughly of the form: because of A, B will happen; and if C does not hold, B will not happen.
+
+Writing it in falsifiable form has one immediate benefit: **you find out what data you need**. If your hypothesis does not contain "if C does not hold", it cannot be tested — it only sounds reasonable.
+
+The second benefit is that you settle in advance what failure looks like. A great many projects do not collapse because the result was poor. They collapse because nobody decided, at the start, what a null result would look like. Without a failure criterion, every outcome can be read as "acceptable".
+
+## Link three: the design — variables and controls, written down before you start
+
+The point of the design step is not complexity. It is **having said it in advance**.
+
+At least four things must be written down:
+
+- **The independent variable**: what exactly you intend to change;
+- **The dependent variable**: what exactly you intend to measure;
+- **The control**: against what, and on genuinely comparable terms;
+- **Confounders**: what else affects the outcome but which you do not intend to manage.
+
+The fourth is the one most often omitted, and the one most often deployed afterwards to explain the result. "It was mainly because the starting weights of that batch were different" — this kind of explanation almost always exists. Putting the confounders on the table beforehand (even if you decide not to control them, at least acknowledge them) is far more honest and far cheaper than explaining it afterwards.
+
+There is one more constraint worth writing into the design: **the sampling protocol**. How many points, at what time, by whom, and how quickly after collection must testing happen. These sound like execution details, but they decide whether your data can be compared with anyone else's — and whether it is still usable three months from now.
+
+## Link four: data — settle the definitions before you collect
+
+One rule: **the collection protocol must be fixed before collection begins.**
+
+The reason is simple: once data starts arriving, changing the definition becomes very hard. Changing it means discarding what has already been collected, and within a project cycle, discarding is the most expensive thing you can do.
+
+Concretely, in animal nutrition: a single figure called "intake" might mean individual intake or pen average, dry-matter basis or as-fed basis. The difference between two such definitions can easily exceed the treatment effect you are trying to detect.
+
+My own practice is to **finish the data dictionary during the design stage** — every field, every unit, every collection timepoint, every owner — and only then start. A field you cannot describe is usually a field you will not use.
+
+On the tooling side: the two sampling-device patents I have been involved in — one for taking samples from fermented feed, one for taking samples from feed-ingredient fermentation bags — are really attempts to solve the problem of whether the collection protocol can be executed consistently. Once sampling depends on personal judgement, the error is large enough to swamp the treatment effect. **Turning sampling into an action rather than a judgement** usually does more for a study than another order of magnitude in instrument precision.
+
+## Link five: the conclusion — reproducible, and explicable
+
+Two requirements, and neither substitutes for the other.
+
+**Reproducible**: someone else, at another time, on another batch, following your written design, should get the same conclusion.
+
+**Explicable**: you can say why the result is what it is, rather than only that the data says so.
+
+These two carry different weight. Reproducibility is the minimum bar; explicability is where the value lies. A reproducible result you cannot explain has almost no practical use, because the next time it will not reproduce.
+
+Here I would add a word about **null results**. No difference is not failure. If the design is sound, a null result is informative — it eliminates a direction and usually points straight at the next question worth asking. Treating nulls as failure pushes the whole team toward only safe choices.
+
+## Link six: adoption — someone takes it, and changes something
+
+The last link is the one most easily skipped: who uses this, and how.
+
+"Adoption" does not mean "has been cited" and does not mean "an expressed interest from a company". Real adoption needs at least:
+
+- **Someone who takes it on** — a named receiver, not a department;
+- **Someone who changes something** — the user's daily work has to adjust slightly;
+- **A channel back** — results from use have to be able to return to the research side.
+
+The third is most often overlooked and matters most for long-term value. If results do not come back, the next iteration loses its most valuable input, and the research drifts back to becoming a literature problem.
+
+And one fact worth accepting: **adoption is gradual, not an event**. The usual path is that the idea is first mentioned as an interesting reference, then adopted by one concrete decision, and only later becomes routine. It can stall at any point — and stalling at "everyone agrees it makes sense" is the most common place to stop.
+
+This is why driving adoption takes not one presentation but repeated, correctly-timed raising of the idea, until it becomes somebody else's own tool.
+
+## A checklist you can use
+
+The six links compress into six questions, worth asking one by one when a topic is discussed:
+
+1. **Real problem**: is there someone who would want this answer immediately?
+2. **Hypothesis**: can I write down the condition under which it fails?
+3. **Design**: are the variable, control, confounders and sampling protocol written down?
+4. **Data**: fix the definitions before collecting, not after.
+5. **Conclusion**: can others reproduce it, and can I explain it?
+6. **Adoption**: who takes it, what changes, and how does the result come back?
+
+If one of the six has no clear answer, I consider the project not yet ready to start — not because it is a bad idea, but because **it will most likely produce something impressive and unusable**, and that outcome costs a team more than not starting.
+
+## Finally
+
+After twenty years of fundamental research, I have come to accept a slightly counter-intuitive position: **the value of research lies not only in whether a conclusion is right, but in whether it can be used**.
+
+That is not a lowering of academic standards. Every link above is hard work — turning a vague problem into something measurable, writing a hypothesis that can be overturned, putting confounders on the table before you start. These are exactly what rigorous research looks like.
+
+It is only the last link, adoption, that asks for something that does not look like research: **going to find the person who would want the answer immediately**. Nobody does that for us.
+
+---
+
+*An original essay, written from research experience in animal nutrition and feed science. No data from any ongoing project is included.*
+
+**问答**
+
+**How do I know a research question is a real problem?**
+
+Look for something that keeps recurring on the floor but has never been formally posed as a question: blurry, cross-department, unclaimed. The hard test is whether somebody would want the answer immediately, even before it exists.
+
+**What is the difference between a hypothesis and a topic?**
+
+Researching X is a topic, not a hypothesis. A hypothesis is a sentence that can be knocked down, roughly because A, B will happen; if C does not hold, B does not hold. Written that way you immediately know what data you need.
+
+**Is a negative result a failure?**
+
+No. If the design is sound, a negative result carries information: it rules out a direction and often points straight at the next question to ask. Treating it as failure teaches a team to make only safe choices.
+
+**What counts as real adoption?**
+
+At least three things: someone takes it, meaning a named receiver rather than a department; someone changes something, meaning the user's daily routine shifts; and there is a feedback channel, meaning what happened comes back to the research side. Adoption is gradual, not an event.
+
+### 科研选题怎么才能落到地上
+
+- 发布：2026-10-22
+- 标签：科研选题、成果转化、动物营养、方法论
+- 主题：科研方法（https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/research-method/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/research-that-lands/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/research-that-lands.md
+
+选题能不能落地，不取决于实验做得多漂亮，而取决于它有没有走完真问题、假设、方案、数据、结论、落地这条链路。每一环都有各自的判断标准，缺一环，成果就只能停在文献里。
+
+**结论先行**
+
+选题能不能落地，不取决于实验做得多漂亮，而取决于它有没有走完真问题、假设、方案、数据、结论、落地这六环。每一环都有各自能被证伪的判断标准，缺一环，成果就只能停在文献里。六个问题里有一个答不清楚，这个课题就还不到可以开工的程度。
+
+**关键要点**
+
+- 真问题必须是一线反复出现的。文献里的问题多半已经被别人解决过；现场那些模糊、跨部门、没人认领的事，才是科研最擅长处理的部分。
+- 假设要写成一句可以被推翻的话：「因为 A，所以 B；只要 C 不成立，B 就不成立」。写不出失败标准，实验结果永远只能被解读成「还行」。
+- 方案阶段必须写下自变量、因变量、对照和干扰因素，并把采样口径定死。事后解释几乎总是存在的，事前承认要诚实得多，也便宜得多。
+- 采集口径必须在采集之前定好。口径一改，已采的部分就作废，而在项目周期里，作废成本是最高的。
+- 结论要能被复现，也要能被解释：可复现是及格线，可解释才是价值。真正的落地要求有人接手、有人会改、有反馈通道。
+
+这些年带团队做课题，回顾下来，那些最后真被用上的工作，和那些做得很漂亮但停在论文里的工作，差别往往不在努力程度，也不在实验难度。
+
+差别在于**链路**。
+
+我把一条能落地的课题路径拆成六环：真问题、假设、方案、数据、结论、落地。逐环说说每一步到底要过什么。
+
+## 第一环：真问题——它必须是一线反复出现的
+
+很多选题的起点是文献，不是现场。这不一定是错的，但它有一个结构性缺陷：文献里的问题是**已经被别人解决过的问题**。你能读到它，说明它已经有答案了。你再做一个，多半是换个条件重复一遍。
+
+而现场的真正难点是：从数据看板、报表、饲料厂、养猪场反复冒出来、但从来没被作为一个问题被正式提出过的那些事。它们通常长这样：
+
+- 一个指标在不同厂之间算出来差很多，但没人说得清差在哪；
+- 一个配方在实验站效果很好，落到大场就说不清；
+- 一批原料换供应商之后，出问题但查不出原因。
+
+这类问题的特征是：**模糊、跨部门、没人认领**。正好也是科研最擅长处理的部分——把模糊的东西变成可测量的东西。
+
+选题阶段我给自己的一条硬要求是：**这个问题的答案，哪怕做出来，也必须有人立刻想知道**。如果做完了要等三年才有人问「这个结果能不能用在生产上」，那它大概率一开始就不是个真问题。
+
+## 第二环：假设——必须写成一句可以被推翻的话
+
+从问题到假设，中间有一步经常被跳过：直接把「我要研究 X」当成假设。
+
+「研究 X」不是假设，是题目。假设是一句可以被推翻的话，形式上大致是「因为 A，所以 B 会发生；只要 C 不成立，B 就不成立」。
+
+写成可推翻的形式有个直接好处：**你会立刻知道自己需要什么样的数据**。如果假设里写不出「如果 C 不成立」，那说明这个假设其实没法被检验，它只是听起来合理。
+
+第二个好处是提前把「不成立」这件事说清楚。很多课题做不下去，不是因为结果不好，而是因为从一开始就没人想好「什么样的结果算失败」。没有失败标准，实验结果永远只能被解读成「还行」。
+
+## 第三环：方案——变量和对照要在动手前讲清楚
+
+方案这一步的核心不是复杂，而是**事先说清楚**。
+
+必须写下来的至少有四样：
+
+- **自变量**：你打算改变的到底是什么；
+- **因变量**：你打算测量的到底是什么；
+- **对照**：跟谁比，比的条件是否真的可比；
+- **干扰因素**：哪些东西会影响结果但你不打算管。
+
+第四项最容易被忽略，也最容易在事后被拿来解释结果。「其实主要是那批猪的初始体重不一样」——这类事后解释几乎总是存在的。提前把干扰因素列出来（哪怕决定不去控制它，至少让它在方案里被承认），比事后解释要诚实得多，也便宜得多。
+
+还有一个约束值得写进方案：**采样口径**。采多少个点、什么时间采、谁采、采完多久内检测。这些听起来是执行细节，实际上决定了你的数据能不能和别人比较，也决定了这批数据三个月后还能不能用。
+
+## 第四环：数据——先定口径，再开始采
+
+这一环的原则只有一句：**采集口径必须在采集之前定好**。
+
+原因很简单：数据一旦开始采，你就很难再去改变口径。因为改变意味着已采的部分作废，而在项目周期里，作废成本是最高的。
+
+具体到动物营养领域的例子：同一个「采食量」，是记录个体还是记录栏均？是记录干物质还是采食状态？不同口径之间的差异，可能大于你要检验的处理效应。
+
+我自己的做法是**在方案阶段把数据字典写完**：每个字段、每个单位、每个采集时点、每个责任人都写清楚，然后才开始动手。写不清楚的字段，说明它在后面也一定用不上。
+
+顺便提一句工具层面：我们做的两件取样装置专利（一种发酵饲料取样装置、一种饲料原料发酵袋取样装置），本质就是在解决「采集口径能不能被稳定执行」的问题。采样这件事一旦靠人凭经验，误差就大到可以淹没处理效应。**让采样变成一个动作而不是一个判断**，往往比把检测仪器的精度再提高一个数量级更有用。
+
+## 第五环：结论——能被复现，也能被解释
+
+这一环有两个要求，缺一不可。
+
+**能被复现**：换一个人、换一个时间、换一个批次，按你写的方案走一遍，结论应该还在。
+
+**能被解释**：你能说清楚为什么会是这个结果，而不只是「数据就是这样」。
+
+这两个要求的分量不同。「能被复现」是及格线，「能被解释」才是价值所在。一个可复现但无法解释的结果，在生产上几乎没有用——因为下一次它就不会复现了。
+
+在这里我想加一句**关于阴性结果的态度**：没有差异不是失败。如果方案设计得当，阴性结果同样有信息量——它排除了一个方向，并且往往直接指向了下一个该问的问题。把阴性结果当成失败，会让整个团队只敢做安全的选择。
+
+## 第六环：落地——有人接手，而且用得上
+
+最后一环也是最容易被忽略的：谁会用，怎么用。
+
+「落地」不等于「有人引用」，也不等于「有企业表示感兴趣」。真正的落地至少要满足：
+
+- **有人接手**——明确的接收方，不是一个部门；
+- **有人会改**——使用者的日常操作里，需要做出一点调整；
+- **有反馈通道**——用了之后的结果能回到研究端。
+
+第三点最常被忽略，也最决定长期价值。如果使用结果回不来，下一轮迭代就失去了最重要的一手输入，研究会慢慢脱离现场，重新变成文献里的问题。
+
+而且要接受一个事实：**落地是渐进的，不是事件**。通常的路径是：先在一线被当作一个参考性的说法被提及，然后被某个具体决策采用，最后才变成常规动作。这中间每一步都可能停住——停在「大家觉得有道理」这一步，是最常见的状态。
+
+所以推动落地这件事，需要的不是一次汇报，而是一遍遍地在正确的场合用正确的方式提起它，直到它变成别人自己的工具。
+
+## 一份可以拿去用的自检清单
+
+把这六环压成六个问题，在选题会上逐条问：
+
+1. **真问题**：这个答案做出来，有谁会立刻想知道？
+2. **假设**：我能写出一句被推翻的条件吗？
+3. **方案**：变量、对照、干扰因素、采样口径都写下来了吗？
+4. **数据**：口径定死了再采，而不是采完再想。
+5. **结论**：别人能复现，我也能解释。
+6. **落地**：谁接手、怎么改、结果怎么回来。
+
+六个问题里有一个答不清楚，我就认为这个课题还不到可以开工的程度——不是因为它不好，而是因为**它大概率会做出一个漂亮但用不上的东西**，而那种成果对团队的消耗，比不做要大得多。
+
+## 最后
+
+做了二十年基础研究，我越来越接受一个有点反直觉的判断：**科研的价值不只体现在结论的对错，也体现在结论能不能被使用**。
+
+这不意味着降低学术标准。恰恰相反，前面六个环节里每一个都是硬功夫——把模糊问题变成可测量的问题、写出可被推翻的假设、把干扰因素提前摆上桌，这些恰恰是扎实研究的标志。
+
+只是最后那一环「落地」，要求我们额外做一件不太像科研的事：**去找到那个会立刻想知道答案的人**。这件事没有人会替我们做。
+
+---
+
+*本文为本人原创随笔，观点来自动物营养与饲料科学领域的科研工作体会。文中不涉及任何在研项目的具体数据。*
+
+**问答**
+
+**怎么判断一个选题是不是「真问题」？**
+
+看它是不是一线反复出现、却从来没被作为一个问题正式提出过的事——模糊、跨部门、没人认领。硬标准是：这个问题的答案哪怕做出来，也必须有人立刻想知道。
+
+**假设和题目有什么区别？**
+
+「研究 X」是题目，不是假设。假设要写成一句可以被推翻的话，大致是「因为 A，所以 B 会发生；只要 C 不成立，B 就不成立」。写成可推翻的形式，你立刻就知道自己需要什么样的数据。
+
+**阴性结果算失败吗？**
+
+不算。如果方案设计得当，阴性结果同样有信息量——它排除了一个方向，并且往往直接指向了下一个该问的问题。把阴性结果当成失败，会让整个团队只敢做安全的选择。
+
+**什么叫真正的落地？**
+
+至少满足三点：有人接手（明确的接收方，不是一个部门）、有人会改（使用者的日常操作需要做出一点调整）、有反馈通道（用了之后的结果能回到研究端）。落地是渐进的，不是事件。
+
+### Five gates in farm digitalisation, and the test for each
+
+- 发布：2026-09-10
+- 标签：Digitalisation、Farm management、Decision criteria、Organisational delivery
+- 主题：Digitalisation（https://cooliowxr.github.io/xiangrong-wang-site/en/topics/digitalisation/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/farm-digitisation-reality/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/farm-digitisation-reality.md
+
+Digital programmes rarely fail on technology. They stall at five gates — data availability, definition parity, field closure, ownership and payback — and each of them needs a test that can actually be falsified.
+
+**结论先行**
+
+Most digital programmes do not die of technology; they die of a very plain omission, the inability to say why the thing was supposed to be useful at all. Break usefulness into five gates, data availability, definition parity, field closure, ownership and payback, give each a test that can be falsified, and ask them one by one at the start. If three or more cannot be answered, what the programme needs is a more honest definition of its goal, not a better technical solution.
+
+**关键要点**
+
+- Data availability asks whether a field is a by-product of the process or whether somebody does a job purely to fill it in. Manual entry costs you latency, a permanently non-zero missing rate, and a definition that quietly drifts.
+- Definition parity asks whether the same metric means the same thing across plants and months. Where definitions differ, the system's cross-plant comparison means nothing in business terms, even though the report looks highly professional.
+- Field closure asks whether the people in the barn will change tomorrow's actions because of a number on the screen. Closure only exists if front-line feedback actually flows back into the system; otherwise it breaks by itself within a month.
+- Ownership asks who maintains the data and who answers for the conclusions the system produces. It is harder to adjust than architecture: joining two data streams needs no signature, but deciding who is accountable touches posts, appraisal and how benefit is shared.
+- Payback asks whether the benefit lands on the front line rather than staying at department level, as cost per kilogram of gain for a given farm, team or feeder, or weaned pigs per sow per year.
+
+After driving a digital programme through a full cycle, I am increasingly certain of one thing: **most digital programmes do not die of technology. They die of a much plainer failure — they never manage to answer "on what basis would you say this works?"**
+
+Technology selection, data platforms, dashboards: all of these are comparatively easy. The hard part is taking "useful" apart into a handful of gates you can check one by one, and giving each gate a criterion that can be falsified.
+
+Here are the five gates I actually use to screen work.
+
+## Gate one: data availability
+
+**The test: is the data produced automatically by the process, or typed in by someone?**
+
+This looks elementary, yet it is where the majority of programmes hit their first real wall.
+
+Manually entered data has three unavoidable properties: it lags, it is entered selectively, and the definition drifts. The first two are familiar. The third is the subtler and more damaging one — the same field means something slightly different to different people in different months, but in the database it looks identical every time.
+
+To pass this gate, one question is enough: is this value a by-product of the work, or does someone do extra work purely to fill it in?
+
+The second is not unacceptable. But you should be clear about the price — it is always behind the process, and its missing rate stays high.
+
+## Gate two: definition parity
+
+**The test: does the same metric name mean the same thing across plants and across months?**
+
+In a feed company that has grown by acquisition, inconsistent metric definitions are the norm. Feed conversion, intake, target-hit rate, mortality — each plant may define them slightly differently.
+
+Individually no plant is wrong. The moment you compare them across sites, the trouble starts, and it produces a genuinely bad outcome: **cross-site analysis the business cannot use, presented with a professionalism the business will trust**.
+
+The practical way through is the only way: write the definitions down, reconcile them one by one, and name one owner for each. A metric you cannot write down is usually a metric nobody has yet thought through.
+
+## Gate three: field closure
+
+**The test: has the system's conclusion travelled back to the farm and been verified by the people working there?**
+
+Plenty of systems stop at producing a report. A report does not make decisions; decisions happen in the barn.
+
+To see whether the loop is closed, watch one behaviour: **does a number on the screen change what someone does tomorrow?** If yes, the loop is closed. If no, the system is a screen that people glance at once a day.
+
+One more thing is easily missed: **does feedback from the floor actually return into the system?** If nothing changes after someone raises a problem, then nobody raises a second one, and the loop closes itself within a month.
+
+## Gate four: ownership
+
+**The test: who maintains this data, and who is accountable for the conclusions the system produces?**
+
+This gate gets skipped in almost every programme, and then comes back all at once six months after go-live.
+
+Data goes dirty, definitions drift, models fall out of date. A system nobody is responsible for loses credibility in silence — and the loss produces no clear signal. By the time you notice, nobody trusts it any more.
+
+Worth noting that **ownership is harder to change than architecture**. Linking a data flow technically requires nobody's signature. Defining who answers for it when the data is wrong touches roles, appraisal and incentives.
+
+Which is why this is usually the last gate discussed seriously, and the one that should be discussed first.
+
+## Gate five: payback
+
+**The test: can the benefit be quantified at the level of the floor rather than at departmental level?**
+
+Every programme calculates payback. The calculation is usually arranged so that it stops meaning anything. The familiar formula is system cost divided by avoided feed cost, divided by an allocation coefficient across departmental average output. The only function this serves is to convert an account you cannot state into a number that looks good.
+
+The formula that is actually useful lands on the floor: at one farm, one team, one feeder, how much did the cost per kilogram of gain fall, or how many weaned pigs per sow per year did the system add?
+
+If the answer can be expressed at that granularity, the benefit is real. If it cannot, the programme has not yet found its real point of leverage.
+
+## How to use the five gates
+
+I would not recommend treating them as a sequence of approvals — that makes programmes slow. Their use is closer to a **question list**, asked once at the point where a programme is framed:
+
+1. Is our data produced automatically?
+2. Does this metric mean the same thing in every plant?
+3. Has the system's conclusion been verified on a farm?
+4. Who maintains it, and who is accountable?
+5. Can the benefit be quantified on the floor?
+
+If three or more come back unclear, then what the programme needs right now is not a better technical proposal. It is a more honest definition of the goal.
+
+One counter-intuitive but effective practice: **treat "we cannot answer that" as a finding rather than an obstacle**. The moment you can say clearly which gates you have not passed, the programme becomes healthier than most — because resources then go where the programme is actually stuck, instead of being spread evenly across a dashboard.
+
+## A closing note
+
+Not one of the five gates above is a technical question. That is probably the most uncomfortable thing about digital transformation: **technology selection is what you are good at, while the thing that decides success is what you are not good at**.
+
+There is a compensation, though. It means the things that block you are, in general, discussable, assignable and fixable — rather than merely something you have to wait for.
+
+---
+
+*An original essay, written from practical experience in digitalisation at a feed company and in farm technical management. No internal data from any specific company is included.*
+
+**问答**
+
+**What kills digital programmes most often?**
+
+Not technology selection. It is failing to answer the question of why this is supposed to be useful at all. Selecting a platform and building dashboards are easy; turning usefulness into a handful of checkable gates, each with a falsifiable test, is the hard part.
+
+**Why does definition parity matter so much?**
+
+After consolidation and expansion, feed conversion ratio, intake, target-hit rate and mortality can each mean slightly different things in different plants. That is fine inside one plant and fatal across plants: the comparison the system produces carries no business meaning, while the report still looks very professional.
+
+**Why is ownership usually discussed last?**
+
+Because it is not a technical problem. Joining two data streams needs nobody's signature, but saying who is responsible when a data field goes wrong moves posts, appraisal and the distribution of benefit. So it gets skipped in almost every programme and then surfaces all at once, about six months after go-live.
+
+**How should the five gates be used?**
+
+Not as a series of approvals, which only makes the programme slow. Treat them as a question list to run through once at the start. If three or more cannot be answered, the programme now needs a more honest definition of its goal rather than a better technical solution.
+
+### 猪场数字化的五道关口，与每道关口的判断标准
+
+- 发布：2026-09-10
+- 标签：数字化转型、猪场管理、判断标准、组织落地
+- 主题：数字化落地（https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/digitalisation/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/farm-digitisation-reality/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/farm-digitisation-reality.md
+
+数字化项目停在大屏演示阶段，往往不是技术选型的问题，而是卡在数据可得性、口径一致性、现场闭环、责任归属和投入产出五道关口上。每一道关口都应该有一个能被证伪的判断标准。
+
+**结论先行**
+
+大多数数字化项目不是死于技术，而是死于一个朴素的环节——它没能回答「凭什么说它有用」。把「有用」拆成数据可得性、口径一致性、现场闭环、责任归属、投入产出五道关口，每一关给出一个能被证伪的判断标准。立项时逐条问一遍，三条以上答不清楚，项目最需要的就不是更好的技术方案，而是更诚实的目标定义。
+
+**关键要点**
+
+- 数据可得性：这条数据是流程的副产品，还是有人专门为了填它而干活？人工录入的代价是时效永远比流程慢、缺失率长期存在、录入口径会悄悄漂移。
+- 口径一致性：同一个指标名在不同厂、不同月份是否是同一个意思？不统一的直接后果是系统给出的横向对比在业务上没有意义，但报表看着非常专业。
+- 现场闭环：猪场的人会不会因为系统上的某个数字而改变明天的操作？一线反馈如果真的回流到系统里，闭环才存在，否则会在一个月内自己断开。
+- 责任归属：谁维护这些数据，谁为系统给出的结论负责？责任归属比技术架构更难调整——技术上打通数据流不需要签字，但要明确「这条数据出错谁负责」要动到岗位、考核和利益分配。
+- 投入产出：收益要能落到一线，而不是停在部门口径——某个猪场、某个班组、某个饲喂员的每公斤增重成本降了多少、每头母猪年提供断奶仔猪数提高了多少。
+
+做过一轮数字化项目推动之后，我越来越确定一件事：**大多数数字化项目不是死于技术，而是死于一个很朴素的环节——它没能回答「凭什么说它有用」。**
+
+技术选型、数据平台、可视化大屏，这些都好办。难的是把「有用」拆成几个能被逐条检查的关口，并且在每个关口上给出可证伪的判断标准。
+
+下面五道关口，是我实际用过的筛选顺序。
+
+## 第一关：数据可得性
+
+**判断标准：数据是系统自动产生的，还是人工录入的？**
+
+这一关看似基础，却是绝大多数项目真正的第一道坎。
+
+人工录入的数据有三个无法回避的问题：滞后、选择性录入、以及录入口径的漂移。前两个大家熟悉，第三个最隐蔽——同一个字段，不同的人在不同月份填的东西并不一样，但它在数据库里长得一模一样。
+
+要过这一关，问一句就够：这条数据是流程的副产品，还是有人专门为了填它而干活？
+
+后者不是不能接受，但要清楚代价——它的时效永远比流程慢，而且缺失率会长期存在。
+
+## 第二关：口径一致性
+
+**判断标准：同一个指标名，在不同厂、不同月份，是否是同一个意思？**
+
+饲料企业合并扩张之后，指标口径不统一是常态。料肉比、采食量、达标率、死亡率——这些词在每个厂的定义都可能略有差别。
+
+单看一个厂没问题，横向一比就出事。这会导致一个很糟糕的结果：**系统给出的对比分析，在业务上没有意义**，但报表上看着非常专业。
+
+过这一关的实操办法只有一个：把口径写下来，一条一条对，并且指定一个人负责。写不下来的指标，多半是还没想清楚。
+
+## 第三关：现场闭环
+
+**判断标准：系统的结论有没有回到猪场，被一线验证过？**
+
+很多系统止步于「出报表」。报表本身不产生决策，决策发生在猪舍里。
+
+判断有没有闭环，看一个动作：**猪场的人会不会因为系统上的某个数字而改变明天的操作？** 如果会，闭环存在；如果不会，那系统对现场而言只是一个每天要看一眼的大屏。
+
+我还要补一条容易被忽略的：**一线反馈是否真的回流到系统里**。如果一线指出问题之后系统没有变化，那第一次之后就不会再有人反馈，闭环会在一个月内自己断开。
+
+## 第四关：责任归属
+
+**判断标准：谁维护这些数据，谁为系统给出的结论负责？**
+
+这一关几乎在所有项目里都被跳过，然后在项目上线半年后集中爆发。
+
+数据会脏、口径会漂、模型会失效。没有人负责维护的系统，会在沉默中逐渐失去可信度——而且失去可信度的过程没有明显信号，等你发现的时候，已经没人信它了。
+
+值得注意的是，**责任归属比技术架构更难调整**。技术上打通一条数据流不需要任何人签字；但要明确「这条数据出错谁负责」，需要动到岗位、考核和利益分配。
+
+所以这一关通常是最晚才被认真讨论的一关，也是最该提前讨论的一关。
+
+## 第五关：投入产出
+
+**判断标准：收益能不能被量化到一线，而不是停在部门口径？**
+
+几乎每个项目都会算一遍投入产出，但算的方式常常让它失去意义。常见的算法是：系统投入 ÷ 节约的物料成本 ÷ 部门平均产量的分摊系数。这个算法唯一的作用是把一个说不清的账，算成一个好看的数。
+
+真正有用的算法要能落到一线：某个猪场、某个班组、某个饲喂员，这个系统让他的**每公斤增重成本降了多少、或者每头母猪年提供断奶仔猪数提高了多少**。
+
+能落到这个颗粒度，收益才是真的；落不到，说明项目还没有找到它真正的作用点。
+
+## 这五关怎么用
+
+我不建议把五道关口当成一道道审批——那会让项目变得很慢。它们的用法更像一个**问题清单**，在立项时逐条问一遍：
+
+1. 我们的数据是自动产生的吗？
+2. 这个指标在各厂是同一个意思吗？
+3. 系统的结论回到猪场验证过吗？
+4. 谁维护、谁负责？
+5. 收益能落到一线吗？
+
+如果三条以上答不清楚，那么这个项目当前最需要的不是更好的技术方案，而是更诚实的目标定义。
+
+有一个反直觉但很有效的做法：**把「说不清」当成一个明确的结论，而不是一个障碍**。当我们能够对每一关明确说出「这一关我们还没过」，项目就已经比大部分情况更健康了——因为此时资源会被投向真正卡住的地方，而不是被平均分配到一个大屏上。
+
+## 一点补充
+
+上面五关里，没有一关是技术问题。这大概是数字化转型最让人不适的地方：**技术选型是你们最擅长的事，而项目成败主要取决于你们最不擅长的事**。
+
+但这也有一个好处——它意味着卡住的地方通常是可以被讨论、被分工、被解决的，而不是只能被等待。
+
+---
+
+*本文为本人原创随笔，观点来自饲料企业数字化与猪场技术管理的实际工作体会。文中不涉及任何具体企业的内部数据。*
+
+**问答**
+
+**数字化项目最常见的死因是什么？**
+
+不是技术选型，而是没能回答「凭什么说它有用」。技术选型、数据平台、可视化大屏都好办，难的是把「有用」拆成几个能被逐条检查、并给出可证伪判断标准的关口。
+
+**为什么口径一致性这么关键？**
+
+饲料企业合并扩张后，料肉比、采食量、达标率、死亡率这些词在每个厂的定义都可能略有差别。单看一个厂没问题，横向一比就出事——系统给出的对比分析在业务上没有意义，报表上却看着非常专业。
+
+**责任归属为什么通常最晚才被讨论？**
+
+因为它不是技术问题。技术上打通一条数据流不需要任何人签字，但要明确「这条数据出错谁负责」需要动到岗位、考核和利益分配。所以它几乎在所有项目里都被跳过，然后在项目上线半年后集中爆发。
+
+**这五道关口该怎么用？**
+
+不要当成一道道审批，那会让项目变得很慢。把它们当问题清单，在立项时逐条问一遍。如果三条以上答不清楚，项目当前最需要的不是更好的技术方案，而是更诚实的目标定义。
+
+### Precision nutrition takes five gates to land
+
+- 发布：2026-07-18
+- 标签：Precision nutrition、Digital formulation、Industrial implementation、Ingredient evaluation
+- 主题：Precision nutrition（https://cooliowxr.github.io/xiangrong-wang-site/en/topics/precision-nutrition/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/precision-nutrition-landing-path/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/precision-nutrition-landing-path.md
+
+A digital formulation system going live is not the same as precision nutrition landing. Ingredients, requirements, formulation, validation and scale-up have to work as one chain before a formula becomes something you can actually run.
+
+**结论先行**
+
+A digital formulation system going live is not the same as precision nutrition landing. Ingredients, requirements, formulation, validation and scale-up have to work as one chain before a formula becomes something you can actually run. What digitalisation buys here is speed, not correctness; if the first three gates are not solid, the system simply makes your mistakes travel faster.
+
+**关键要点**
+
+- The first job of ingredient data is to make ingredients comparable. Near-infrared spectroscopy solves frequency and the laboratory solves anchoring; neither replaces the other. The real output is a coefficient of variation for every ingredient type.
+- Requirements must come from a model, not from an empirical factor. The value of a model is not that it beats a person but that it knows when it may be wrong; every requirement parameter carries an applicable range and an uncertainty interval.
+- In formulation, constraints matter more than the objective function. Nutritional, safety, physical and cost constraints all have to be set, and the rule is to satisfy the hard constraints first and then find the cheap solution among the feasible ones.
+- Validation needs two tracks. The trial track rules out what we assumed worked; the production track exposes what worked in the laboratory but not on a farm. Only when both point the same way is it safe to roll out.
+- At scale-up you watch repeatability, not optimality. Batch consistency, pelleting parameters, mixing uniformity, storage conditions and barn temperature all make the same formula behave differently in different places.
+
+The easiest thing to misunderstand about the digital nutrition system I have been helping to build is this: once the system is live, it looks as though precision nutrition has landed.
+
+It has not. The system simply makes the act of calculating faster. Precision nutrition requires five things to hold in sequence — ingredient data, nutrient requirements, formulation, validation and scale-up. If any link in that chain is empty, all the effort upstream is discounted on the farm.
+
+Let me take the five gates one at a time, because most of the trouble I have seen was not a technical failure. It was a gate that got skipped.
+
+## Gate one: ingredient data — make ingredients comparable
+
+The most common mistake in a formulation discussion is to go straight to "what does corn cost, what does soybean meal cost", skipping over the prior question: what is this batch of corn actually worth nutritionally?
+
+The problem with ingredient values is rarely that they are unknown. It is that they are known but imprecise. Take samples from the same batch of corn at different times and the protein, fibre and moisture all move. That movement is large enough to change the optimal solution. Run a formulation on last quarter's assay sheet and the model is solving a question that has already changed.
+
+So the first gate has a deliberately plain objective: **make ingredients comparable to each other**.
+
+We combine rapid near-infrared screening with periodic laboratory checks. Near-infrared solves frequency — every batch on arrival can be scanned. The laboratory solves anchoring — regular re-calibration keeps the near-infrared readings tied to real assay values. Neither substitutes for the other. With near-infrared alone, the system drifts quietly at some point; with the laboratory alone, you are back to a manual process.
+
+The real output of this gate is not an assay sheet. It is **a coefficient of variation attached to every ingredient type**. Once you have that number, every later cost optimisation has an honest boundary.
+
+## Gate two: requirements — needs come from models, not from habit
+
+With ingredient data in place, the next question is how much the animal actually needs.
+
+This step is easily reduced to "a number plus an adjustment factor". Experience is not useless, but it has one fatal property: **it cannot tell you the conditions under which it stops working**.
+
+The same growing pig needs different amounts under different temperatures, ages and health states. A rule of thumb assumes those differences away. When the environment changes, or the breed changes, the rule does not raise an alarm — it simply keeps returning a plausible answer.
+
+The value of a model is not that it is more accurate than a person. It is that **it knows when it may not be accurate**. We require every requirement parameter to carry an applicable range and an uncertainty band, so the formulation side receives not "13.2% crude protein" but "13.2% crude protein under this assumption; under a different assumption this figure moves like so".
+
+Without a band, there is no way to tell whether a given formulation is sitting on the edge of its assumptions.
+
+## Gate three: formulation — constraints matter more than the objective
+
+By this point most people imagine a formulation system as something that takes a list of ingredients and returns the cheapest possible diet.
+
+What actually decides whether a diet can be used is the constraint set, not the objective function.
+
+Constraints fall into at least four groups:
+
+- **Nutritional** — minimum digestible amino acids, energy floors and ceilings;
+- **Safety** — maximum inclusion for certain components, prohibited ingredients;
+- **Physical** — particle size, fluidity, pelleting performance;
+- **Cost** — the price band within which the solution is being sought.
+
+If you minimise cost alone, the solver will hand back a diet that is barely compliant, physically unmakable, or dependent on a single cheap ingredient to the point of fragility. Such a diet looks beautiful on a screen and turns into a batch problem in the plant.
+
+The rule we set for the solver is: **satisfy the hard constraints first, then find the cheap solution inside the feasible set**. We would rather pay a little more than build something that is not stable.
+
+## Gate four: validation — run two tracks
+
+A formula that solves is not yet a formula that works. At this point you have to validate, and I insist on running two tracks at once.
+
+**The trial track**: control group, sample size, observation indices. If you see no difference, then the difference may not exist. This track exists to catch the case where "we thought it worked".
+
+**The production track**: put the diet into a working farm and check it against real intake, growth, diarrhoea and cost data. This track exists to catch the case where "it worked in the laboratory but not on the farm".
+
+Only when both tracks point the same way is it safe to roll out. In my experience the two disagree more often than people assume — environmental differences and differences in starting weight are the usual culprits.
+
+One more thing about validation: **the result is not always positive**. A formulation that shows no difference is itself information. It tells you that either the hypothesis was wrong or the effect was buried in noise. That is far more useful than quietly "keeping it running to see".
+
+## Gate five: scale-up — consistency beats local optimality
+
+Making one point work does not mean you can reproduce it.
+
+What this stage tests is **consistency**: does the formula still hold with a different batch of ingredients, a different season, a different plant, a different crew?
+
+More things affect consistency than people expect — batch stability of raw materials, pelleting parameters, mixing uniformity, storage conditions, barn temperature. All of these make "the same formula" behave differently in different places.
+
+So at the scale-up stage the question is not whether the formula is optimal. It is whether it is repeatable. Repeatability sometimes means giving up a little theoretical optimality to keep the acceptable range of ingredients narrower and the process requirements simpler.
+
+**Prove it at one point, then scale it.** The order cannot be reversed, and the cost of reversing it is the whole system failing together.
+
+## About the word "digital"
+
+Having gone through all five gates, one more thought. The value of digitalisation here is speed, not correctness.
+
+A system can give you a formulation in five minutes, but it cannot tell you whether the ingredient values are right, whether the requirement model fits the current herd, or whether the constraints have been set sensibly. An error in any of the first three gates will be faithfully amplified by the system — it just makes the error travel faster.
+
+That is why I keep saying that the barrier to digital formulation is not technology. It is **how solid the fundamentals of the first three gates are**. Weak ingredient data turns precision nutrition into automated guesswork; a need model without a stated range turns it into codified habit; constraints that nobody thought through turn it into making the impossible merely executable.
+
+It is also why so much of our time goes into ingredient evaluation, sampling capability and data accumulation — work that produces no demo and no applause. It does not look intelligent, but it decides whether the whole structure can stand.
+
+---
+
+*An original essay, written from first-hand experience in ingredient evaluation, formulation and group-level formulation management. No data from any confidential project is included.*
+
+**问答**
+
+**The formulation system is live. Does that mean precision nutrition has landed?**
+
+No. The system only makes computing faster. Landing requires five things to hold in turn: ingredient data, nutrition requirement, formulation, validation and scale-up. If any link in the middle is empty, the work before it gets discounted on the farm.
+
+**Why say that digitalisation solves speed rather than correctness?**
+
+The system can give you a formula in five minutes, but it cannot tell you whether the ingredient values are right, whether the requirement model fits the current herd, or whether the constraints are set correctly. Any misjudgement in the first three gates is faithfully amplified; the system just makes the error travel faster.
+
+**How should near-infrared and laboratory analysis divide the work?**
+
+Near-infrared handles frequency, testing every day and covering every batch that arrives. The laboratory handles anchoring, periodically calibrating the near-infrared result back to the true assay value. With only near-infrared, the system drifts quietly at some point; with only the laboratory, the system degrades into manual work.
+
+**Why satisfy hard constraints before chasing the cheapest solution?**
+
+Optimising cost alone returns a solution that is barely compliant on nutrition, impossible to manufacture physically, or heavily dependent on one cheap ingredient. That solution looks fine on the computer and becomes a batch problem at the feed mill. A little more expensive is better than unstable.
+
+### 精准营养真正落地，要依次过五关
+
+- 发布：2026-07-18
+- 标签：精准营养、配方数字化、产业化落地、原料评价
+- 主题：精准营养（https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/precision-nutrition/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/precision-nutrition-landing-path/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/precision-nutrition-landing-path.md
+
+数字配方系统上线不等于精准营养落地。把原料检测、营养需要、配方求解、试验验证和规模复制五件事真正做成一条链，配方才从"算得出来"变成"用得住"。
+
+**结论先行**
+
+数字配方系统上线不等于精准营养落地。原料数据、营养需要、配方求解、试验验证、规模复制，五件事依次成立，配方才从「算得出来」变成「用得住」。这套体系里数字化解决的是速度，不是正确性——前三关的基本功不扎实，系统只是让错误跑得更快。
+
+**关键要点**
+
+- 原料数据的第一目标是「让原料之间可以比较」。近红外解决频次问题，实验室解决锚定问题，两者不能互相替代；真正的产出是每个原料品种都带着一个变异系数。
+- 营养需要量必须来自模型而不是经验系数。模型的价值不在于它比人准，而在于它知道自己什么时候可能不准——每个需要量参数都要带上适用范围和不确定性区间。
+- 配方求解里约束条件比目标函数重要。营养、安全、物理、成本四类约束都要设；规矩是先满足硬约束，再在可行解里找便宜的，宁可贵一点，不要不稳。
+- 验证必须跑两条轨道：试验轨道排除「我们以为有效」，生产轨道发现「实验室有效但现场不成立」，只有两条一致才敢推广。
+- 规模复制阶段要盯「是否可重复」而不是「是否最优」。原料批次、制粒工艺、混合均匀度、储存条件、猪舍温度，都会让同一个配方产生不同的结果。
+
+这几年做的数字营养体系，最容易被误解的一点是：系统上线了，好像精准营养就落地了。
+
+其实不是。系统只是把「算」这件事做得更快，但精准营养要落地，是五件事依次成立——原料数据、营养需要、配方求解、试验验证、规模复制。中间任何一环是空的，前面的努力都会在猪场里打折。
+
+我把这五关拆开讲，因为踩过的坑大多不是技术问题，而是环节被跳过了。
+
+## 第一关：原料数据——先让原料可比较
+
+大多数配方讨论的第一个错误，是直接谈「玉米多少钱、豆粕多少钱」，跳过了「这批玉米的营养值到底是多少」。
+
+原料值最大的问题不是「不知道」，而是**知道了但不精确**：同一批次的玉米，不同时间取样，蛋白、粗纤维、水分都有差异。这个差异大到足以改变最优解。如果拿三个月前的化验单去算今天的配方，再精妙的模型都是在解一个已经变了的问题。
+
+所以第一关的目标很朴素：**让原料之间可以比较**。
+
+我们用的是近红外快速检测加实验室定期复核的组合。近红外解决频次问题——每天都能测，覆盖每一批到厂原料；实验室解决锚定问题——定期把近红外结果校回真实化验值。两者不能互相替代，只有近红外，系统会在某个时间点悄悄漂移；只有实验室，系统就退化成人工作业。
+
+这一关真正的产出不是一张化验单，而是**每个原料品种都带着一个变异系数**。拿到这个数，后面所有的成本优化才有一个真实的边界。
+
+## 第二关：营养需要——需要量来自模型，而不是经验
+
+原料数据齐了，接下来是「猪到底需要多少」。
+
+这一步最容易被做成「拍脑袋 + 经验系数」。经验不是没用，但它有一个致命特点：**它不会告诉你自己在什么条件下失效**。
+
+同一个生长猪，在不同温度、不同日龄、不同健康状态下，需要量是不一样的。经验系数默认这些差异不存在，一旦环境变了或者品种变了，它不会报警，只会继续给出一个看起来合理的答案。
+
+模型的价值不在于它比人准，而在于**它知道自己什么时候可能不准**。我们要求每一个需要量参数都带上适用范围和不确定性区间，配方端拿到的不是「需要 13.2% 粗蛋白」，而是「需要 13.2% 粗蛋白，在该假设下；换个假设，这个值会怎么动」。
+
+没有区间，就没法判断某个配方是不是踩在了假设的边界上。
+
+## 第三关：配方求解——约束条件比目标函数重要
+
+到了这一步，多数人对「配方系统」的想象是：给一堆原料，输出一个成本最低的配方。
+
+但真正决定配方能不能用的，是约束条件，不是目标函数。
+
+约束至少包括四类：
+
+- **营养约束**——最低可消化氨基酸、能量的上下限；
+- **安全约束**——某些成分的上限、某些原料的禁用条件；
+- **物理约束**——粒度、流动性、制粒性能；
+- **成本约束**——这是在一个什么价位区间里求解。
+
+如果只做成本最小化，求解器会给出一个营养上勉强合规、物理上做不出来、或者极端依赖某一个低价原料的方案。这种方案在电脑里很漂亮，到饲料厂就变成一个批次问题。
+
+我们给求解器设的规矩是：**先满足硬约束，再在可行解里找便宜的**。宁可贵一点，不要不稳。
+
+## 第四关：试验验证——两条轨道都要跑
+
+配方算出来不等于效果成立。到这一步必须做验证，而且我坚持要跑两条轨道。
+
+**第一条是试验轨道**：设定对照、设定样本、设定观察指标。看不到差异，就说明差异可能不存在。这条轨道的作用是排除「我们以为有效」。
+
+**第二条是生产轨道**：把新配方放到实际猪场跑，用真实的采食、生长、腹泻与成本数据回检。这条轨道的作用是发现「实验室有效但现场不成立」。
+
+只有两条轨道都指向同一个方向，才敢推广。经验上，两条轨道不一致的情况并不罕见——常见的元凶是环境差异和初始体重差异。
+
+还要说一句：验证的结果**不总是正向的**。一个配方在试验里没打出差异，本身就是有价值的信息，它告诉你要么假设错了，要么差异被噪声盖住了。比含糊地「继续用着看看」要诚实得多。
+
+## 第五关：规模复制——一致性比单点最优重要
+
+单个点做成了，不等于能复制。
+
+这一步考验的是**一致性**：换一袋原料、换一个季节、换一个厂区、换一批工人，配方还成立吗？
+
+影响一致性的因素比想象的多：原料批次稳定性、制粒工艺参数、混合均匀度、储存条件、猪舍温度。这些都会让「同一个配方」在不同地方产生不同的结果。
+
+所以规模复制阶段要盯的不是「配方是否最优」，而是「配方是否可重复」。为了可重复，有时需要放弃一点理论最优，换取更窄的原料使用范围、更简单的工艺要求。
+
+**先单点跑通，再推广**，顺序不能反。反过来做，代价是整个体系一起翻车。
+
+## 关于「数字」这两个字
+
+写完这五关，我想多说一句：这套东西里，数字化解决的是「速度」，不是「正确性」。
+
+系统可以让你五分钟出一个配方，但不能替你判断原料值准不准、需要量模型适不适合当前猪群、约束条件设得对不对。前三关里任何一关的判断失误，都会被系统忠实地放大——它只是让错误跑得更快。
+
+所以我常说，配方数字化的门槛不是技术，是**前面三关的基本功扎不扎实**。原料数据做不扎实，数字营养就只是把猜测自动化；营养需要说不清适用范围，数字营养就只是把经验固化；约束条件想不到位，数字营养就只是把不可执行变成可执行。
+
+这也是为什么我们把大量时间花在原料评价、检测能力和数据积累这些看起来不「智能」的事情上。它们不产生演示效果，但它们决定整套体系是不是真的能站住。
+
+---
+
+*本文为本人原创随笔，观点来自原料评价、配方技术与集团配方管理一线的实践体会。文中不涉及任何未公开项目的具体数据。*
+
+**问答**
+
+**配方系统上线了，是不是精准营养就落地了？**
+
+不是。系统只是把「算」这件事做得更快。精准营养落地要五件事依次成立：原料数据、营养需要、配方求解、试验验证、规模复制。中间任何一环是空的，前面的努力都会在猪场里打折。
+
+**为什么说数字化只解决速度，不解决正确性？**
+
+系统可以让你五分钟出一个配方，但替你判断不了原料值准不准、需要量模型适不适合当前猪群、约束条件设得对不对。前三关里任何一关判断失误，都会被系统忠实地放大——它只是让错误跑得更快。
+
+**近红外和实验室化验，怎么分工？**
+
+近红外解决频次问题：每天都能测，覆盖每一批到厂原料。实验室解决锚定问题：定期把近红外结果校回真实化验值。只有近红外，系统会在某个时间点悄悄漂移；只有实验室，系统就退化成人工作业。
+
+**为什么求解器要先满足硬约束，再找便宜的？**
+
+如果只做成本最小化，求解器会给出一个营养上勉强合规、物理上做不出来、或者极端依赖某一个低价原料的方案。这种方案在电脑里很漂亮，到饲料厂就变成一个批次问题。
+
+### The gap between the Chinese and US feed industries is not formulation — it is value distribution
+
+- 发布：2026-06-12
+- 标签：Industry perspectives、Feed value chain、US study tour、Digital transformation
+- 主题：Value chain and value distribution（https://cooliowxr.github.io/xiangrong-wang-site/en/topics/value-chain/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/us-feed-value-chain/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/us-feed-value-chain.md
+
+After visiting eleven companies across the US feed value chain in April 2026, my conclusion is that the gap in formulation technology is narrowing, while the structural difference in who captures the value is the more fundamental divide.
+
+**结论先行**
+
+After visiting eleven companies across the US feed value chain in April 2026, my conclusion is that the gap in formulation technology is narrowing, while the structural difference in who captures the value is the more fundamental divide. The formulation capability, raw-material evaluation and processing standards of leading Chinese firms are already sound; what differs is how value is carved up along the chain.
+
+**关键要点**
+
+- The itinerary deliberately covered the whole spectrum, from additive suppliers and premix companies to nutrition service providers, complete-feed producers, cooperative feed mills and independent hog operations. Every link on the chain has room for a specialised business to survive rather than being swallowed by one segment.
+- Leading US companies have broadly moved from selling products to selling outcomes: no longer organised around tonnage and unit price, but around the customer's profit, production efficiency, health risk and return on capital.
+- The value in US pig feed has visibly shifted away from the complete-feed black box towards premix and additives plus independent nutrition advice, data platforms and contract manufacturing capacity. Customers no longer want to hand every decision to the feed mill.
+- Four characteristics interlock to make selling outcomes possible, namely vertical integration, fine specialisation, strong raw-material endowment, and a high degree of digitised decision-making.
+- A note to my own work: opening the black box is only the first step. The real question is whether our own value can migrate from a bag of feed into the customer's outcome.
+
+In April 2026 I accompanied our chairman Liu Chang on a study tour of the US feed industry. The question I went with was concrete: where exactly is the gap between Chinese and American feed companies?
+
+The answer turned out to be less obvious than I expected.
+
+## A tour designed across segments
+
+Eleven companies, deliberately chosen to span different business models along the chain:
+
+- **Additive suppliers** — Alltech and Jianmin
+- **Concentrate and premix companies** — Nutriquest
+- **Nutrition service providers** — CSA
+- **Complete-feed producers** — Cargill
+- **Cooperative feed mills**
+- **Independent hog operations**
+
+The itinerary is itself a structural observation: in a complete value chain, every link has room for a specialised business to survive, rather than being swallowed by one dominant segment.
+
+## From selling products to selling outcomes
+
+The most immediate impression was that leading US companies have broadly moved from "selling products" to "selling outcomes".
+
+"Selling outcomes" means the logic of the business has changed. Instead of organising around tonnage and unit price, the business is organised around the customer's profit, production efficiency, health risk and return on capital. The very existence of nutrition service providers is the evidence: they do not sell feed, they sell the outcome of keeping pigs healthy and productive.
+
+That is a shift in where value is created and where it is claimed.
+
+## The difference is not formulation, it is distribution
+
+Halfway through the tour it became clear what the real question was:
+
+> The largest difference between the Chinese and US feed industries lies not in formulation technology itself, but in how value is distributed along the chain.
+
+Technically, the formulation capability, ingredient evaluation capability and process discipline of leading Chinese companies are no longer weak — in several segments they are already competitive. The real difference is how the value on the chain is carved up.
+
+US swine feed value has clearly shifted away from the "complete feed black box" toward:
+
+> premix and additives + independent nutrition consulting + data platforms + toll manufacturing capacity
+
+The customer no longer needs — and is no longer willing — to hand every decision to the feed mill as an opaque box. Formulation becomes a specialised service that can be bought on its own and invoked by a data platform; manufacturing capacity becomes flexible toll capacity; and the job of "keeping pigs well" is carried by nutrition consultants and data platforms.
+
+China still runs mainly on complete feed, but the forces pushing in that direction are already at work.
+
+## Four features of the US hog industry
+
+Several characteristics of the US hog industry also stood out:
+
+1. **High vertical integration** — breeding, feeding, slaughter and processing are connected within a few large firms
+2. **Fine professional division** — every link is served by specialists rather than generalists
+3. **Strong raw material endowment** — corn and soybean meal supply is a structural advantage
+4. **Highly digitalised decision-making** — production data is captured, analysed and acted on routinely
+
+These four reinforce each other, and together they are what make the "selling outcomes" model possible: with enough data, fast enough decisions and fine enough specialisation, a service can be separated out of the product and priced on its own.
+
+## A note to my own work
+
+The digital nutrition system we have been building — from ingredient analysis and nutrient requirement prediction, through in-house formulation, to feedback from the farm — is, in essence, about opening up that black box.
+
+But opening the box is only the first step. The real question is not whether we can formulate more accurately. It is whether we can **move our own value out of a bag of feed and onto the customer's result**.
+
+That looks like the hardest and most worthwhile thing Chinese feed companies have to do over the next decade.
+
+---
+
+*This piece draws on the April 2026 US feed value chain study tour and on previous hands-on experience in feed formulation, technical R&D and group-level formulation management.*
+
+**问答**
+
+**Where exactly is the gap between the Chinese and US feed industries?**
+
+Not in formulation technology itself, but in how value is distributed along the chain. On the technical side the formulation capability, raw-material evaluation and processing standards of leading Chinese firms are already sound, and in some niches genuinely good. The real difference is how value is carved up.
+
+**What does selling outcomes mean in practice?**
+
+The logic of the business changes. Instead of being organised around tonnage and unit price, products and services are organised around the customer's profit, production efficiency, health risk and return on capital. The value proposition moves from having a good bag of feed to making more money per pig.
+
+**What stands out about the US hog industry?**
+
+Vertical integration, where breeding, feeding, slaughter and food processing are linked by a few companies; fine specialisation, with specialist firms at every step rather than one doing everything; strong raw-material endowment, with structural cost advantages in corn and soybean meal; and a high degree of digitised decision-making, where collecting, analysing and acting on production data has become routine.
+
+**What does this mean for our own digital nutrition work?**
+
+Our digital nutrition system, from ingredient detection and requirement prediction to the autonomous formulation platform and farm response feedback, is in effect opening the black box too. But opening it is only the first step; the real question is whether we can move our own value from a bag of feed onto the customer's result.
+
+### 中美饲料产业链的差异，不在配方技术，而在价值分配结构
+
+- 发布：2026-06-12
+- 标签：行业观察、饲料产业链、美国考察、数字化转型
+- 主题：产业链与价值分配（https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/value-chain/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/us-feed-value-chain/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/us-feed-value-chain.md
+
+2026 年 4 月随团调研美国饲料产业链上 11 家不同业态企业之后，我的判断是：配方技术上的差距在收敛，但价值究竟被分配给谁，构成了两国饲料行业更本质的分野。
+
+**结论先行**
+
+2026 年 4 月随团调研美国饲料产业链上 11 家不同业态企业之后的判断是：中美饲料行业的最大差异不在配方技术本身，而在价值分配结构。中国头部企业的配方、原料评价与工艺水平已经不弱，真正的差距是价值在链条上被怎么切分——配方能力变成可单独采购的服务，产能变成可灵活调用的代工资源，「养好猪」这件事由营养咨询和数据平台承接。
+
+**关键要点**
+
+- 行程刻意覆盖全业态：添加剂企业、核心料公司、营养服务公司、全价料公司、合作社饲料厂、独立养猪公司——每一环都有专业化的生存空间，而不是被某一个环节吞掉。
+- 美国头部企业普遍已经从「卖产品」转到「卖结果」：不再以吨位和单价为中心，而是围绕客户的利润、生产效率、健康风险和资本回报来组织产品与服务。
+- 美国猪料的价值已明显从「全价料黑箱」转向「预混料 / 添加剂 + 独立营养咨询 + 数据平台 + 代工产能」，客户不再愿意把全部决策交给饲料厂黑箱。
+- 支撑「卖结果」模式的四个特征互相咬合：高度一体化、专业分工细、原料禀赋强、决策数字化程度高。
+- 对自己的提醒：打开黑箱只是第一步。真正的问题是我们能不能把自己的价值，从一袋饲料里迁移到客户的结果上。
+
+2026 年 4 月，陪同董事长刘畅对美国饲料产业链上的企业进行调研。出发前我的问题很具体：中国的饲料企业和美国的饲料企业之间，差距到底在哪儿？
+
+回来的答案有点出乎意料。
+
+## 一条覆盖全业态的行程
+
+11 家企业，刻意选的是产业链上不同业态：
+
+- **添加剂企业**——奥特奇、建民
+- **核心料公司**——Nutriquest
+- **营养服务公司**——CSA
+- **全价料公司**——嘉吉
+- **合作社饲料厂**
+- **独立养猪公司**
+
+这样的排布本身就是一次结构观察：一条完整的价值链上，每一环都有专业化的生存空间，而不是被某一个环节吞掉。
+
+## 从"卖产品"到"卖结果"
+
+最直接的感受是，美国头部企业普遍已经从"卖产品"转到"卖结果"。
+
+所谓"卖结果"，指的是业务组织逻辑变了：不再以吨位和单价为中心，而是围绕客户的利润、生产效率、健康风险和资本回报来组织产品与服务。营养服务公司的存在本身就是证据——它不卖饲料，它卖的是"把猪养好"这个结果。
+
+这背后是价值主张的重心位移：从"我有一包好料"，变成"我能让你每头猪多赚多少钱"。
+
+## 差异不在配方，在分配结构
+
+走到行程的后半段，我才看清真正的问题：
+
+> 中美饲料行业的最大差异，不在配方技术本身，而在价值分配结构。
+
+从技术角度看，中国头部企业的配方能力、原料评价能力和工艺水平已经不弱，甚至在部分细分赛道上做得相当好。真正的差距是：**价值在链条上被怎么切分。**
+
+美国猪料的价值，已经明显从"全价料黑箱"转向：
+
+> 预混料 / 添加剂 + 独立营养咨询 + 数据平台 + 代工产能
+
+客户不再需要、也不再愿意把全部决策交给饲料厂黑箱。配方能力变成一项可被单独采购、可被数据平台调用的专业服务；生产产能变成可被灵活调用的代工资源；而"养好猪"这件事本身，由营养咨询和数据平台承接。
+
+中国虽然仍以全价料为主，但这股力量正在向同一个方向演变。
+
+## 美国养猪业的三个特征
+
+一路上还观察到美国养猪业的几个显著特点：
+
+1. **高度一体化**——从育种、饲养、屠宰到食品加工，纵向链条被少数企业打通
+2. **专业分工细**——每个环节都有专精的公司，而不是大而全
+3. **原料禀赋强**——玉米、豆粕的产量与成本优势是结构性的
+4. **决策数字化程度高**——生产数据的采集、分析与决策已经日常化
+
+这四条互相咬合，最终支撑起前面所说的"卖结果"模式：数据足够多，决策足够快，专业分工足够细，才有条件把服务从产品里拆出来单独定价。
+
+## 对我们自己的一点提醒
+
+我们正在做的数字营养体系——从原料检测、营养需要预测，到自主配方系统，再到猪场效果反馈——本质上也是在把"黑箱"打开。
+
+但打开黑箱只是第一步。真正的问题不是我们能不能把配方做得更准，而是**我们能不能把自己的价值，从一袋饲料里迁移到客户的结果上**。
+
+这大概是中国饲料企业未来十年最难、也最值得做的一件事。
+
+---
+
+*本文观点来自 2026 年 4 月美国饲料产业链调研行程，以及此前在饲料配方、技术研发与集团配方管理一线的工作体会。*
+
+**问答**
+
+**中美饲料行业的差距到底在哪？**
+
+不在配方技术本身，而在价值分配结构。从技术角度看，中国头部企业的配方能力、原料评价能力和工艺水平已经不弱，甚至在部分细分赛道上做得相当好。真正的差距是价值在链条上被怎么切分。
+
+**「卖结果」具体指什么？**
+
+业务组织逻辑变了：不再以吨位和单价为中心，而是围绕客户的利润、生产效率、健康风险和资本回报来组织产品与服务。价值主张从「我有一包好料」变成「我能让你每头猪多赚多少钱」。
+
+**美国养猪业有哪些值得注意的特征？**
+
+高度一体化（育种、饲养、屠宰到食品加工被少数企业打通）、专业分工细（每个环节都有专精公司，而不是大而全）、原料禀赋强（玉米、豆粕的产量与成本优势是结构性的）、决策数字化程度高（生产数据的采集、分析与决策已日常化）。
+
+**对我们自己的数字营养体系有什么提醒？**
+
+我们正在做的数字营养体系——从原料检测、营养需要预测，到自主配方系统，再到猪场效果反馈——本质上也是在把黑箱打开。但打开只是第一步，真正的问题是我们能不能把自己的价值，从一袋饲料里迁移到客户的结果上。
+
+### From selling products to selling outcomes: three layers of a digital nutrition system
+
+- 发布：2026-04-08
+- 标签：Digital nutrition、Feed formulation、Precision nutrition、Industry practice
+- 主题：Digital nutrition system（https://cooliowxr.github.io/xiangrong-wang-site/en/topics/digital-nutrition/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/from-product-to-outcome/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/en/writing/from-product-to-outcome.md
+
+The Hongtong digital nutrition system is not about moving traditional formulation work online. It splits the chain of ingredients, requirements, formulation and response into three layers that can be measured and priced independently.
+
+**结论先行**
+
+If precision nutrition is only traditional formulation work moved online, it delivers very little value. What compounds is splitting the chain of ingredients, requirements, formulation and response into three layers, ingredient data, requirement models, and formulation with response, each of which can be measured and priced on its own. Once the black box is opened, formulation capability can be lifted out of a bag of feed and sold as a standalone service.
+
+**关键要点**
+
+- The ingredient layer turns batch-by-batch laboratory submission into batch-by-batch instant knowledge. Ingredient information moves from a monthly rhythm to a live input, and only then does everything computed downstream mean anything.
+- The requirement layer answers a specific question: how much nutrition does this animal need on this day on this farm. Requirements vary with breed, age, sex, physiological state, intake, stress and management conditions; they are not a constant.
+- The formulation and response layer must include the return of results. Real feedback on intake, growth, health and cost has to travel back to the first two layers to correct the models; otherwise those two layers are only accurate on paper.
+- The closed loop runs from ingredient detection to nutrition requirement, autonomous formulation, farm response, and back through data reflow and model iteration. With the chain connected, formulation capability can be separated from the bag and called, and priced, on its own.
+- Digital nutrition is not a universal remedy. It needs reliable ingredient data, solid requirement research and customers willing to pay for outcomes, all at once. Miss any one and the system degrades into a more expensive formulation tool.
+
+In May 2020 I joined New Hope Liuhe as General Manager, Digital Nutrition Center, Feed BU, where I led the construction of the Hongtong digital nutrition system, built from "1+8" modules.
+
+Looking back, the most valuable thing these years produced was not the precision of any single module, but a change of mind:
+
+> If precision nutrition simply means moving traditional formulation work online, the value it creates is very limited.
+
+## Why three layers rather than one system
+
+The most common mistake in digital nutrition is reading "precision" as "calculating more accurately". The formulation model grows more complex, the parameters multiply, the interface gets more impressive — and the customer's production results barely move.
+
+What actually compounds is breaking the chain into three layers that can be **measured independently**.
+
+### Layer 1 — Ingredient data
+
+Ingredients are where all the uncertainty starts. The same batch of corn, the same soybean meal analysis, yields different metabolisable energy, amino acid composition and digestible lysine depending on when the sample was taken.
+
+Near-infrared analysis changes the rhythm of the business: ingredients move from "sent to the lab every batch" to "known in real time". Only when ingredient information arrives continuously does everything downstream become meaningful.
+
+### Layer 2 — Requirement models
+
+Nutrient requirements are not constants. They shift with breed, age, sex, physiological state, intake, stress and management conditions.
+
+This layer answers one question: **for this pig, on this day, in this barn, how much nutrition does it actually need?**
+
+"Hongtong SAT for Beef", released in 2022, precisely evaluates the nutritional requirements of beef cattle and tailors optimal TMR diets for individual farms. "Hongtong SAT for Swine", now in development, predicts the nutrient requirements of pigs from breed, age and environmental factors, and designs the most suitable swine diets using near-infrared measurements of feed ingredient nutrients.
+
+### Layer 3 — Formulation and response
+
+Given credible ingredient data and credible requirements, formulation becomes genuinely *in-house* rather than merely applied.
+
+My team developed the proprietary "Hongtong NHF" formulation system, now used in every feed factory of the New Hope system, making New Hope Liuhe the first livestock and feed enterprise in China to run an in-house formulation system. The project received New Hope Group's "Technology-Driven Advanced Team" Award in 2021.
+
+This layer must also close the loop: real feedback on intake, growth, health and cost has to travel back into the first two layers. Otherwise, however accurate the model is on paper, it is only accurate on paper.
+
+## From black box to closed loop
+
+Connecting the three layers gives the data flow:
+
+> Ingredient analysis → nutrient requirements → in-house formulation → herd response → (data feedback and model iteration)
+
+Once the black box is opened, the structure of value distribution changes with it. Formulation capability can be lifted out of a bag of feed and become a specialised service that can be invoked and priced on its own.
+
+This is also why the shift from "selling products" to "selling outcomes" felt so concrete during the April 2026 US study tour: American peers are already doing it. The only open question for China is the timetable.
+
+## A line that is easy to overlook
+
+Digitalisation of a business eventually comes down to a plain test:
+
+> data-izing operations, assetizing data, and valuing assets
+
+That is how I would summarise the key path after completing all twelve online courses and their assignments in the “New Hope–Harvard Digital Transformation Acceleration Program” run by Harvard Business School in 2021–2022.
+
+- **Data-izing operations** — turn information that used to live in people's heads and spreadsheets into data inside systems
+- **Assetizing data** — let that data accumulate, stay traceable and stay reusable instead of leaving with staff turnover
+- **Valuing assets** — let the data asset enter value distribution, and ultimately the customer's profit and loss statement
+
+I was selected as an "Outstanding Participant" among one hundred students, but that sentence is what the programme left behind.
+
+## A practical caution
+
+Digital nutrition is not a universal cure. It needs three things in place at the same time: reliable enough ingredient data, solid enough requirement research, and customers willing to pay for results.
+
+Missing any one of them and the system degrades into a more expensive formulation tool.
+
+---
+
+*This piece draws on a decade of animal nutrition research at the Hunan Institute of Animal Husbandry and Veterinary Medicine (2008–2018) and on leading the digital nutrition system at New Hope Liuhe since 2020.*
+
+**问答**
+
+**Why is moving formulation work online not enough?**
+
+Because precision is most easily mistaken for computing more accurately. The models grow more complex, the parameters multiply, the interface becomes more impressive, and the customer's production results barely move. What compounds is splitting the chain into three separately measurable layers.
+
+**How do the three layers relate to each other?**
+
+As a closed loop: ingredient detection, nutrition requirement, autonomous formulation, farm response, and back through data reflow and model iteration. The first two have to be right for formulation to be autonomous rather than borrowed, and the response has to come back for the first two to keep improving.
+
+**What do the three lines about data mean?**
+
+They summarise what stayed from the New Hope and Harvard digital transformation acceleration programme: turning information that used to live in people's heads and spreadsheets into data in a system; making that data accumulative, traceable and reusable instead of leaving with the people who hold it; and finally letting data assets enter the distribution of value and reach the customer's profit and loss.
+
+**What does digital nutrition need in order to land?**
+
+Three things at once: ingredient data that is reliable enough, requirement research that is solid enough, and a customer relationship where the customer is willing to pay for outcomes. Miss any one of them and the system degrades into a more expensive formulation tool.
+
+### 从卖产品到卖结果：数字营养体系的三层结构
+
+- 发布：2026-04-08
+- 标签：数字营养、饲料配方、精准营养、企业实践
+- 主题：数字营养体系（https://cooliowxr.github.io/xiangrong-wang-site/zh/topics/digital-nutrition/）
+- 页面：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/from-product-to-outcome/
+- Markdown 原文：https://cooliowxr.github.io/xiangrong-wang-site/zh/writing/from-product-to-outcome.md
+
+鸿瞳·数字营养体系不是把传统配方工作搬到线上，而是把「原料—需要量—配方—效果」这条链路拆成三个可以独立度量、独立定价的层次。
+
+**结论先行**
+
+精准营养如果只是把传统配方工作搬到线上，它带来的价值非常有限。真正产生复利的是把「原料—需要量—配方—效果」这条链路拆成三层：原料数据层、需要量模型层、配方与效果层。每一层都可以独立度量、独立定价；黑箱一旦打开，价值就能从一袋饲料里被拆出来，单独成为一项专业服务。
+
+**关键要点**
+
+- 原料数据层用近红外把原料从「每批次送检」变成「每批次即时可知」。原料信息从月度节奏变成实时输入，后面的所有计算才有意义。
+- 需要量模型层回答的是「这头猪，这一天，在这个场里，到底需要多少营养」。需要量随品种、日龄、性别、生理状态、采食量、应激与管理条件变化，它不是常数。
+- 配方与效果层必须包含效果的回传。采食、生长、健康与成本的真实反馈要能回到前两层去修正模型，否则前面两层再准，也只是准在纸面上。
+- 闭环的数据流是：原料检测 → 营养需要 → 自主配方 → 猪场效果 →（数据回流与模型迭代）。链路打通后，配方能力可以从一袋饲料里被拆出来，单独调用、单独计量。
+- 数字营养不是万能药。足够可靠的原料数据、足够扎实的需要量研究、以及愿意为结果付费的客户关系，三样缺一，系统就会退化成一个更贵的配方工具。
+
+2020 年 5 月入职新希望六和，担任饲料 BU 数字营养中心总经理，牵头构建了由"1+8"个模块组成的鸿瞳·数字营养体系。
+
+回头看，这几年最值得记录的，不是某个模块做到了什么精度，而是一个认识上的转变：**精准营养如果只是把传统配方工作搬到线上，它带来的价值非常有限。**
+
+## 为什么是三层，而不是一个系统
+
+数字营养最容易走的弯路，是把"精准"理解成"算得更准"。于是配方模型更复杂、参数更多、界面更炫，但客户的生产结果并没有明显改变。
+
+真正产生复利的，是把链路拆成三个**可以独立度量**的层次：
+
+### 第一层：原料数据层
+
+原料是所有不确定性的源头。同一个玉米批次、同一张豆粕化验单，在不同采样时点读出的代谢能、氨基酸组成、可消化赖氨酸都不一样。
+
+近红外快速检测的价值，是把原料从"每批次送检"变成"每批次即时可知"。原料信息从月度节奏变成实时输入，后面的所有计算才有意义。
+
+### 第二层：需要量模型层
+
+营养需要量不是常数。它随品种、日龄、性别、生理状态、采食量、应激与管理条件变化。
+
+这一层要回答的问题是：**这头猪，这一天，在这个场里，到底需要多少营养。**
+
+2022 年开发的"鸿瞳·SAT for Beef"可以精准评估肉牛的营养需要，为牧场量身打造最优 TMR 日粮；正在研发的"鸿瞳·SAT for Swine"则可根据猪品种、日龄和环境等因素预测猪的营养需要量，并通过近红外快速检测的原料营养指标设计最适宜的猪饲料配方。
+
+### 第三层：配方与效果层
+
+有了可信的原料数据和需要量，配方才是"自主"的而非"套用"的。
+
+带领团队开发了具有自主知识产权的"鸿瞳·NHF"配方系统，已在新希望体系内所有饲料厂应用，使新希望六和成为全国第一家使用自主配方系统的农牧企业。2021 年该项目获新希望集团"科技驱动先进团队"奖。
+
+这一层还必须包含**效果的回传**：采食、生长、健康与成本的真实反馈，要能回到前两层去修正模型。否则前面两层再准，也只是准在纸面上。
+
+## 从黑箱到闭环
+
+把上面三层连起来，数据流是这样的：
+
+> 原料检测 → 营养需要 → 自主配方 → 猪场效果 →（数据回流与模型迭代）
+
+黑箱一旦打开，价值分配的结构也就跟着变了：配方能力可以从一袋饲料里被拆出来，成为一项可被单独调用、单独计量的专业服务。
+
+这也是为什么 2026 年 4 月在美国调研时，我对"卖产品到卖结果"的感受那么具体——美国同行已经在这么干了，问题只是中国的时间表。
+
+## 一条容易被忽略的线
+
+业务数字化最后都会落到一句朴素的判断上：
+
+> 业务数据化、数据资产化、资产价值化
+
+这是 2021—2022 年参加"新希望·哈佛数字化转型战略加速项目"时，我完整学完 12 堂在线课程并完成课后作业之后，总结出的关键点。
+
+- **业务数据化**——把原来靠人脑和表格流转的信息变成系统里的数据；
+- **数据资产化**——让这些数据可积累、可追溯、可复用，而不是随人员流动流失；
+- **资产价值化**——最终让数据资产进入价值分配，进入客户的利润表。
+
+我在 100 个学员中被评为"优秀学员"，但这句话本身才是这段学习留下来的东西。
+
+## 一点务实的提醒
+
+数字营养不是万能药。它需要三样东西同时到位：足够可靠的原料数据、足够扎实的需要量研究、以及愿意为结果付费的客户关系。
+
+缺任何一样，系统都会退化成一个更贵的配方工具。
+
+---
+
+*本文整理自本人在湖南省畜牧兽医研究所从事动物营养研究（2008–2018）与在新希望六和牵头数字营养体系建设（2020 至今）中的体会。*
+
+**问答**
+
+**为什么不是把配方工作搬到线上就够了？**
+
+因为「精准」最容易被理解成「算得更准」。于是配方模型更复杂、参数更多、界面更炫，客户的生产结果却没有明显改变。真正产生复利的是把链路拆成三个可以独立度量的层次。
+
+**三层之间是什么关系？**
+
+是一条闭环：原料检测 → 营养需要 → 自主配方 → 猪场效果 →（数据回流与模型迭代）。前两层准了，配方才谈得上「自主」而不是「套用」；效果回传回来了，前两层才会被不断修正。
+
+**「业务数据化、数据资产化、资产价值化」是什么意思？**
+
+这是参加「新希望·哈佛数字化转型战略加速项目」时总结出的三层：把原来靠人脑和表格流转的信息变成系统里的数据；让数据可积累、可追溯、可复用，而不是随人员流动流失；最终让数据资产进入价值分配，进入客户的利润表。
+
+**数字营养体系落地需要什么前提？**
+
+三样同时到位：足够可靠的原料数据、足够扎实的需要量研究、以及愿意为结果付费的客户关系。缺任何一样，系统都会退化成一个更贵的配方工具。
