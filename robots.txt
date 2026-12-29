@@ -65,7 +65,7 @@ User-agent: AhrefsBot
 Allow: /
 
 # 面向 AI / 智能体的内容索引：
-# https://cooliowxr.github.io/xiangrong-wang-site/llms.txt
-# https://cooliowxr.github.io/xiangrong-wang-site/llms-full.txt
+# https://wangxiangrong.cn/llms.txt
+# https://wangxiangrong.cn/llms-full.txt
 
-Sitemap: https://cooliowxr.github.io/xiangrong-wang-site/sitemap-index.xml
+Sitemap: https://wangxiangrong.cn/sitemap-index.xml
